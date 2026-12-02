@@ -1,6 +1,6 @@
 # 14_power_simulation.R
-# How many independent terrestrial flight losses would be needed to test the
-# HWI-sized reversion?
+# How many terrestrial flight losses (5 observed plus randomly chosen
+# single-species losses) would be needed to test the HWI-sized reversion?
 #
 # Design (Montgomerie dataset, MCC tree, model M1):
 #   * Residuals are simulated from the fitted Pagel's-lambda model of each
@@ -21,7 +21,9 @@
 #
 # Caveats: MCC tree only; extra origins placed at random volant tips (real
 # candidates are concentrated in rails and ducks); real flightless species
-# would also bring new covariate values. Treat results as order-of-magnitude.
+# would also bring new covariate values. The sampled tips are not checked for
+# independence (they may be sisters of each other or of an existing flightless
+# clade), so n_origins is a nominal count. Treat results as order-of-magnitude.
 #
 # Each replicate has its own seed (SEED + offset), so results do not depend
 # on the number of cores or the scheduling of parallel workers.
@@ -170,7 +172,7 @@ panel <- function(col, ylab) {
     scale_colour_manual(values = TRAIT_COL, labels = TRAIT_LAB, name = NULL) +
     scale_y_continuous(limits = c(0, 1), labels = scales::percent) +
     scale_x_continuous(breaks = K_GRID) +
-    labs(x = "Independent terrestrial flight losses", y = ylab) +
+    labs(x = "Terrestrial flight losses (nominal)", y = ylab) +
     theme_pub()
 }
 figS1 <- panel("power", "Power to detect HWI-sized reversion") +
