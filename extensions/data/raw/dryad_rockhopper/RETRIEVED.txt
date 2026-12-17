@@ -1,0 +1,14 @@
+Source: Dryad doi:10.5061/dryad.mw6m905v6
+Study: Frugone et al. (2021) rockhopper penguins, ddRAD; Diversity and Distributions, doi:10.1111/ddi.13399
+Licence: CC0 1.0 (Dryad metadata)
+Downloaded 2026-12-16 by the repository owner through the Dryad web site (login required);
+checked against the size and checksum listed by the Dryad API (/api/v2/versions/<id>/files).
+
+file	bytes	digest_type	digest	check
+3taxa_Fst_genDiversity.zip	2182155	sha-256	1a12340be21cbfdeab92caa9620dfb3deee6fb8e972ef3f00f04eca932c95399	not checked: unpacked by the browser into author_inputs/3taxa_Fst_genDiversity/
+FineRadStructure_14226SNPs_93IND_NewNames.vcf	47462272	sha-256	58da6af9b81d5ac74d3fe01e8adae0c570a1a390e2a717e69bb610f08ac59894	OK
+PCA.zip	288102	sha-256	00a10a7cd49e7d8df8fc2e19dddd016d42b60215391e9f7095df92767e002769	not checked: unpacked by the browser into author_inputs/PCA/
+popmap_islands_93IND.txt	3499	sha-256	803d7885fa0df8b90b13528bd5504b82716cca4f21a24662aff30d5b1ae2a0fb	OK
+popmap_species93IND.txt	3514	sha-256	247e701c8d1078eb0b5f61457a7ccb1ae8e90b80b20c281a50db918ef0f9bc4c	OK
+README_Frugoneelat2021.csv	2524	sha-256	82c6d200773482b6fab22e20300a8be21954a1cebeff1f48d4d0d35c1daf9a73	OK
+Structure.zip	241375	sha-256	6e54b92a387dd199b7cc9f474c2d17a08acd5dd0edd221757024ce1449ab0ec4	not checked: unpacked by the browser into author_inputs/Structure/

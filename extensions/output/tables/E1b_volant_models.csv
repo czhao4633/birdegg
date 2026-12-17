@@ -1,0 +1,6 @@
+"dataset","trait","aic_bm","aic_ou","chosen","alpha","sigma2","root"
+"montgomerie","elongation",2078,1992,"OU",0.01773,0.03659,0.01159
+"montgomerie","pointedness",2053,1950,"OU",0.01847,0.03552,-0.41
+"montgomerie","polar_asym",2885,2515,"OU",0.04144,0.1003,-0.09315
+"stoddard","ellipticity",4802,3891,"OU",50,99.61,-0.002631
+"stoddard","asymmetry",4229,3711,"OU",0.0524,0.1376,-0.147

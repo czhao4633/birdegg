@@ -1,0 +1,31 @@
+"dataset","trait","group","n_species","statistic","observed","null_median","null_lo90","null_hi90","share_null_le_obs","share_null_ge_obs"
+"montgomerie","elongation","all flightless",29,"var_flightless",1.31,0.779,0.372,1.61,0.876,0.124
+"montgomerie","elongation","all flightless",29,"extreme_share",0.138,0.103,0,0.31,0.734,0.364
+"montgomerie","elongation","terrestrial",12,"var_flightless",1.5,0.786,0.304,1.85,0.884,0.116
+"montgomerie","elongation","terrestrial",12,"extreme_share",0.167,0.0833,0,0.333,0.8,0.389
+"montgomerie","elongation","diving",17,"var_flightless",0.8,0.485,0.186,1.14,0.83,0.17
+"montgomerie","elongation","diving",17,"extreme_share",0.118,0.0588,0,0.412,0.738,0.382
+"montgomerie","pointedness","all flightless",29,"var_flightless",0.823,0.77,0.392,1.62,0.559,0.441
+"montgomerie","pointedness","all flightless",29,"extreme_share",0.069,0.103,0,0.31,0.481,0.688
+"montgomerie","pointedness","terrestrial",12,"var_flightless",0.624,0.799,0.299,1.75,0.331,0.669
+"montgomerie","pointedness","terrestrial",12,"extreme_share",0.167,0.0833,0,0.333,0.806,0.376
+"montgomerie","pointedness","diving",17,"var_flightless",0.649,0.501,0.192,1.17,0.69,0.31
+"montgomerie","pointedness","diving",17,"extreme_share",0,0.0588,0,0.471,0.388,1
+"montgomerie","polar_asym","all flightless",29,"var_flightless",0.616,0.853,0.465,1.54,0.189,0.811
+"montgomerie","polar_asym","all flightless",29,"extreme_share",0.0345,0.103,0,0.241,0.292,0.902
+"montgomerie","polar_asym","terrestrial",12,"var_flightless",0.139,0.838,0.354,1.82,5e-04,1
+"montgomerie","polar_asym","terrestrial",12,"extreme_share",0.0833,0.0833,0,0.333,0.66,0.68
+"montgomerie","polar_asym","diving",17,"var_flightless",0.534,0.672,0.297,1.49,0.32,0.68
+"montgomerie","polar_asym","diving",17,"extreme_share",0,0.0588,0,0.353,0.3,1
+"stoddard","ellipticity","all flightless",17,"var_flightless",1.32,0.947,0.49,1.68,0.822,0.178
+"stoddard","ellipticity","all flightless",17,"extreme_share",0.118,0.118,0,0.235,0.768,0.503
+"stoddard","ellipticity","terrestrial",8,"var_flightless",1.67,0.896,0.287,2.02,0.886,0.114
+"stoddard","ellipticity","terrestrial",8,"extreme_share",0.25,0.125,0,0.25,0.964,0.178
+"stoddard","ellipticity","diving",9,"var_flightless",0.429,0.919,0.34,1.97,0.103,0.897
+"stoddard","ellipticity","diving",9,"extreme_share",0,0.111,0,0.333,0.394,1
+"stoddard","asymmetry","all flightless",17,"var_flightless",0.841,0.895,0.44,1.66,0.432,0.568
+"stoddard","asymmetry","all flightless",17,"extreme_share",0.0588,0.118,0,0.238,0.484,0.812
+"stoddard","asymmetry","terrestrial",8,"var_flightless",0.311,0.831,0.276,1.93,0.064,0.936
+"stoddard","asymmetry","terrestrial",8,"extreme_share",0.125,0.125,0,0.375,0.798,0.556
+"stoddard","asymmetry","diving",9,"var_flightless",0.713,0.751,0.261,1.82,0.456,0.544
+"stoddard","asymmetry","diving",9,"extreme_share",0,0.111,0,0.333,0.421,1

@@ -1,0 +1,8 @@
+"dataset","trait","generator_role","generator","n_rep","best_S1","best_S2","best_T1","best_T2","best_L1","best_L2","sig2_ratio_lo","sig2_ratio_hi","tau2_ratio_fl_lo","tau2_ratio_fl_hi","tau2_ratio_terr_lo","tau2_ratio_terr_hi","real_sig2_ratio","real_tau2_ratio_fl","real_tau2_ratio_terr"
+"montgomerie","elongation","S1","S1",100,0.68,0.08,0.12,0.05,0.04,0.03,1,1,1,1,1,1,1,1,1
+"montgomerie","elongation","best","S2",100,0.32,0.46,0.12,0.03,0.06,0.01,0.483,5.16,1,1,1,1,2.31,1,1
+"montgomerie","pointedness","S1","S1",100,0.55,0.14,0.12,0.04,0.12,0.03,1,1,1,1,1,1,1,1,1
+"montgomerie","polar_asym","S1","S1",100,0.74,0.04,0.09,0.04,0.05,0.04,1,1,1,1,1,1,1,1,1
+"montgomerie","polar_asym","best","T2",100,0.06,0,0.26,0.57,0.07,0.04,0.683,4.6,9.02e-08,0.456,9.02e-08,0.456,2.43,0.0935,0.0935
+"stoddard","asymmetry","S1","S1",100,0.76,0.09,0.11,0.03,0,0.01,1,1,1,1,1,1,1,1,1
+"stoddard","ellipticity","S1","S1",100,0.64,0.16,0.12,0.02,0.05,0.01,1,1,1,1,1,1,1,1,1

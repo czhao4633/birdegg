@@ -1,0 +1,7 @@
+"origin_id","locomotion","bracket_source","n_flightless_in_tree","stem_median","stem_lo95","stem_hi95","crown_median","crown_lo95","crown_hi95"
+"Penguins","diving","BirdTree posterior (100 trees)",17,63.11,55.88,71.62,25.92,20.2,33.61
+"Ratites","terrestrial","BirdTree posterior (100 trees)",8,78.07,60.73,106.5,54.56,40.35,75.92
+"Gallinula_mortierii","terrestrial","Saitta et al. 2025",1,5.53,NA,NA,0,NA,NA
+"Phalacrocorax_harrisi","diving","Saitta et al. 2025",1,2.37,NA,NA,0,NA,NA
+"Rhynochetos_jubatus","terrestrial","BirdTree posterior (100 trees)",1,35.81,18.1,58.45,0,0,0
+"Strigops_habroptila","terrestrial","BirdTree posterior (100 trees)",1,56.44,54.64,62,0,0,0

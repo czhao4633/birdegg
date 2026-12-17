@@ -1,0 +1,11 @@
+"dataset","trait","model","n","dloglik_median","dloglik_min","dloglik_max","tau2_rel_diff_max"
+"montgomerie","elongation","S1",100,2.16e-06,-1.1e-06,0.000234,0.00232
+"montgomerie","elongation","S2",100,4.58e-06,-7.72e-07,0.00217,0.007
+"montgomerie","pointedness","S1",100,2.47e-06,-4.51e-07,0.000205,0.00122
+"montgomerie","pointedness","S2",100,4.27e-06,-1.29e-06,0.00357,0.0091
+"montgomerie","polar_asym","S1",100,3.02e-06,-5.59e-07,0.000916,0.00238
+"montgomerie","polar_asym","S2",100,4.98e-06,-5.84e-07,0.0018,0.00548
+"stoddard","asymmetry","S1",100,1.93e-06,-1.43e-06,0.000279,0.00114
+"stoddard","asymmetry","S2",100,1.22e-05,-9.69e-07,0.00603,0.00857
+"stoddard","ellipticity","S1",100,3.46e-06,-2.49e-06,0.0035,0.00293
+"stoddard","ellipticity","S2",100,9.48e-06,-2.07e-06,0.00222,0.00552

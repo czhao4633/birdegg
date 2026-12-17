@@ -1,0 +1,150 @@
+"dataset","sample","PC1","PC2","PC3","PC4","species","locality","lat","lon"
+"kiwi_all","SRR4010512",-0.257536,0.00361422,0.00059762,0.00170651,"A. haastii","Kahurangi, Buller dist",-40.78,172.23
+"kiwi_all","SRR4010513",-0.261349,0.00311832,-0.001007,0.00135961,"A. haastii","Ohikanui River, Paparoa Range",-42,171.63
+"kiwi_all","SRR4010514",-0.221503,0.00243743,-0.00377312,0.0134019,"A. owenii","Kapiti Island",-40.85,174.93
+"kiwi_all","SRR4010515",-0.205926,0.00241476,-0.00439092,0.0148295,"A. owenii","Kapiti Island",NA,NA
+"kiwi_all","SRR4010516",-0.212126,0.00204713,-0.0037349,0.015393,"A. owenii","Kapiti Island",-40.85,174.93
+"kiwi_all","SRR4010517",0.0501197,0.131794,0.00273522,-0.00819873,"A. mantelli","Waitangi Forest",-35.255,174.025
+"kiwi_all","SRR4010518",0.0509879,0.133152,0.00384517,-0.00467791,"A. mantelli","Glenbervie",-35.62,174.35
+"kiwi_all","SRR4010519",0.0516359,0.137768,0.00330944,-0.00506886,"A. mantelli","Trounson",-35.725,173.64
+"kiwi_all","SRR4010520",0.0517196,0.134601,-0.000343645,0.00346468,"A. mantelli","Waitangi Forest",-35.255,174.025
+"kiwi_all","SRR4010521",0.0496914,0.132969,0.00243536,-0.00628373,"A. mantelli","Waipoua",-35.62,173.55
+"kiwi_all","SRR4010522",0.0502646,0.131793,0.00280576,-0.00693069,"A. mantelli","Purua",-35.635,174.135
+"kiwi_all","SRR4010523",0.0512773,0.136442,0.00260379,-0.00673837,"A. mantelli","Purua",-35.635,174.135
+"kiwi_all","SRR4010524",-0.26797,0.00472407,0.00127537,-0.0092268,"A. haastii","Ohikanui River, Paparoa Range",-42,171.63
+"kiwi_all","SRR4010525",0.0518646,0.134162,-0.000146606,0.00420847,"A. mantelli","Trounson",-35.725,173.64
+"kiwi_all","SRR4010526",0.0513362,0.136783,0.00336509,-0.00617982,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010527",0.0476676,0.125544,0.000787079,0.00475286,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010528",0.0494514,0.129492,0.003047,-0.00770434,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010529",0.0518071,0.135279,0.00078285,0.00302862,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010530",0.0521018,0.136303,-0.00162154,0.00425395,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010531",0.0508413,0.133687,-0.000769016,0.00528589,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010532",0.0464877,0.124272,0.00398751,-0.00728861,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_all","SRR4010533",0.0508386,0.130802,6.54966e-05,0.0044806,"A. mantelli","near Minginui, Whirinaki Forest",-38.665,176.755
+"kiwi_all","SRR4010534",0.049612,0.13197,0.00351169,-0.00603504,"A. mantelli","near Whirinaki River, Whirinaki Forest,Okahu Valley",-38.68,176.815
+"kiwi_all","SRR4010535",-0.2677,0.00444553,-0.000225352,0.000846592,"A. haastii","Ohikanui River, Paparoa Range",-42,171.63
+"kiwi_all","SRR4010536",0.0499479,0.130141,0.00412641,-0.00538142,"A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165
+"kiwi_all","SRR4010537",0.0453302,0.100627,0.00104867,-0.00314715,"A. mantelli","Te Rata Bay, Lake Waikaremoana, Urewera National Park",-38.763,177.017
+"kiwi_all","SRR4010538",0.0514809,0.131258,-0.000483063,0.00600609,"A. mantelli","Waikopiro Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.755,177.066
+"kiwi_all","SRR4010539",0.0513808,0.134298,0.00363709,-0.00538304,"A. mantelli","Tapuaenui Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.735,177.05
+"kiwi_all","SRR4010540",0.0508382,0.131056,0.00294496,-0.00524725,"A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165
+"kiwi_all","SRR4010541",0.0506903,0.129321,-0.000306033,0.00590889,"A. mantelli","Urewera Nat Park",-38.73,177.15
+"kiwi_all","SRR4010542",0.0506941,0.132936,0.00314984,-0.00472463,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_all","SRR4010543",0.0510069,0.133331,0.00171614,-0.00666961,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_all","SRR4010544",0.0508708,0.132864,0.00356656,-0.0055711,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_all","SRR4010545",0.0514593,0.133072,-0.000242596,0.00513904,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15
+"kiwi_all","SRR4010546",-0.263665,0.00579866,0.00226567,-0.00620298,"A. haastii","along Heaphy track, Saxon",-40.885,172.305
+"kiwi_all","SRR4010547",0.0511354,0.134342,0.00435248,-0.00602949,"A. mantelli","Stratford, New Plymouth",-39.33,174.55
+"kiwi_all","SRR4010548",0.0509902,0.131404,-0.000669234,0.00504669,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15
+"kiwi_all","SRR4010549",0.051762,0.13257,-0.000633066,0.00620279,"A. mantelli","Tongariro Forest, Tongariro National Park",-39.05,175.48
+"kiwi_all","SRR4010550",0.0512386,0.132416,0.000320696,0.00570311,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15
+"kiwi_all","SRR4010557",-0.262856,0.00519927,0.0023054,-0.00901632,"A. haastii","Hurunui",-42.71,171.97
+"kiwi_all","SRR4010566",0.0488101,-0.120748,0.204741,-0.225089,"A. australis","Haast",-44.089,168.786
+"kiwi_all","SRR4010567",0.0491703,-0.119379,0.193427,-0.206522,"A. australis","Thirsty Ridge Mid, Haast",-44.065,168.77
+"kiwi_all","SRR4010568",-0.268622,0.00332279,-0.000755586,0.000887186,"A. haastii","Hurunui",-42.7,171.968
+"kiwi_all","SRR4010569",0.0493541,-0.121523,0.200828,-0.218711,"A. australis","Thirsty Ridge Camp, Haast",-44.07,168.78
+"kiwi_all","SRR4010570",0.0473904,-0.116811,0.196031,-0.214795,"A. australis","Waiatoto, Haast",-44.03,168.84
+"kiwi_all","SRR4010571",0.0420055,-0.104559,0.18194,-0.198611,"A. australis","Waiatoto, Haast",-44.03,168.84
+"kiwi_all","SRR4010572",0.0446242,-0.110848,0.195835,-0.220151,"A. australis","L Greaney, Haast",-44.09,168.79
+"kiwi_all","SRR4010573",0.0499879,-0.12377,0.206571,-0.215631,"A. australis","Branch Creek, South Slip, Haast",-44.033,168.813
+"kiwi_all","SRR4010574",0.0497176,-0.122992,0.196547,-0.197204,"A. australis","Branch Creek, North Slip, Haast",-44.031,168.813
+"kiwi_all","SRR4010575",0.0434236,-0.108177,0.186079,-0.196168,"A. australis","Waiatoto River, Haast",-44.03,168.82
+"kiwi_all","SRR4010576",0.0493381,-0.121555,0.0746156,0.206817,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010577",0.0484883,-0.119522,0.072882,0.218216,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010578",0.0465118,-0.113674,0.0640989,0.18692,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_all","SRR4010579",-0.267743,0.00507604,0.00184822,-0.00710351,"A. haastii","Hurunui",-42.71,171.96
+"kiwi_all","SRR4010580",0.036253,-0.103115,0.0641148,0.175236,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010581",0.042695,-0.101051,0.0423741,0.185307,"A. australis","Te Anau Is, ex Murchison Mountains, Fiordland",-45.19,167.62
+"kiwi_all","SRR4010582",0.0459252,-0.111957,0.0628201,0.175233,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_all","SRR4010583",0.0483344,-0.117225,0.0601656,0.208677,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_all","SRR4010584",0.049332,-0.120175,0.0747213,0.199768,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010585",0.0491248,-0.120212,0.0763732,0.21237,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010586",0.0424792,-0.0966681,0.0655909,0.181757,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_all","SRR4010587",0.0469367,-0.093033,0.00555343,0.127269,"A. australis","Deep Cove, Fiordland",-45.48,167.17
+"kiwi_all","SRR4010589",0.045508,-0.105711,-0.0173029,0.108398,"A. australis","Cormorant River, Resolution Is, Fiordland",-45.68,166.64
+"kiwi_all","SRR4010590",-0.26374,0.00436622,0.00231899,-0.00781831,"A. haastii","Hurunui",-42.706,171.937
+"kiwi_all","SRR4010591",0.0463859,-0.104202,-0.0144419,0.0936058,"A. australis","Cavendish River, Fiordland",-46.16,166.91
+"kiwi_all","SRR4010592",0.0469389,-0.109851,0.00922734,0.134056,"A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07
+"kiwi_all","SRR4010593",0.0472954,-0.111033,0.00878848,0.143064,"A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07
+"kiwi_all","SRR4010594",0.0474232,-0.11014,-0.0102495,0.11889,"A. australis","Resolution Is, Fiordland",-45.68,166.64
+"kiwi_all","SRR4010595",0.0465862,-0.106184,0.00628826,0.114347,"A. australis","Burt Flat, Supper Cove, Fiordland",-45.7,167.01
+"kiwi_all","SRR4010596",0.0466572,-0.109368,0.00612531,0.130019,"A. australis","Bridge, Supper Cove, Fiordland",-45.69,166.97
+"kiwi_all","SRR4010597",0.04841,-0.113714,-0.254788,-0.0979299,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.927,167.803
+"kiwi_all","SRR4010598",0.048304,-0.113892,-0.250115,-0.0880595,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.922,167.805
+"kiwi_all","SRR4010599",0.0482207,-0.114387,-0.253587,-0.0979857,"A. australis","Mason Bay, Stewart Is",-46.924,167.803
+"kiwi_all","SRR4010600",0.0431663,-0.101795,-0.22005,-0.0945153,"A. australis","Stewart Is/Rakiura",-46.926,167.792
+"kiwi_all","SRR4010601",-0.271037,0.00464263,0.00210003,-0.00915368,"A. haastii","Hurunui",NA,NA
+"kiwi_all","SRR4010602",0.0440421,-0.104448,-0.232045,-0.102161,"A. australis","Mason Bay, Stewart Is",-46.927,167.796
+"kiwi_all","SRR4010603",0.0481685,-0.112921,-0.248481,-0.104144,"A. australis","Mason Bay, Stewart Is",-46.924,167.798
+"kiwi_all","SRR4010604",0.047879,-0.111818,-0.243158,-0.106641,"A. australis","Mason Bay, Stewart Is",-46.926,167.797
+"kiwi_all","SRR4010606",0.0467361,-0.110075,-0.258853,-0.101401,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.924,167.798
+"kiwi_all","SRR4010607",0.04572,-0.107502,-0.246984,-0.0911677,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808
+"kiwi_all","SRR4010608",0.0479014,-0.113621,-0.257438,-0.0991863,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808
+"kiwi_australis","SRR4010566",0.197144,-0.238118,0.00393624,-0.00769105,"A. australis","Haast",-44.089,168.786
+"kiwi_australis","SRR4010567",0.184237,-0.219072,0.00266208,-0.00624433,"A. australis","Thirsty Ridge Mid, Haast",-44.065,168.77
+"kiwi_australis","SRR4010569",0.191664,-0.231184,0.00490715,-0.0104263,"A. australis","Thirsty Ridge Camp, Haast",-44.07,168.78
+"kiwi_australis","SRR4010570",0.189902,-0.227166,0.00569222,0.000728475,"A. australis","Waiatoto, Haast",-44.03,168.84
+"kiwi_australis","SRR4010571",0.16935,-0.207815,0.00864155,-0.00483227,"A. australis","Waiatoto, Haast",-44.03,168.84
+"kiwi_australis","SRR4010572",0.185537,-0.230685,0.00641265,-0.00608484,"A. australis","L Greaney, Haast",-44.09,168.79
+"kiwi_australis","SRR4010573",0.191313,-0.222378,0.0213057,0.0248469,"A. australis","Branch Creek, South Slip, Haast",-44.033,168.813
+"kiwi_australis","SRR4010574",0.189013,-0.210871,0.015718,0.023618,"A. australis","Branch Creek, North Slip, Haast",-44.031,168.813
+"kiwi_australis","SRR4010575",0.177966,-0.205261,0.021409,0.0210923,"A. australis","Waiatoto River, Haast",-44.03,168.82
+"kiwi_australis","SRR4010576",0.0873296,0.192207,-0.194936,0.125725,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010577",0.0868817,0.195618,-0.212438,0.138105,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010578",0.0721629,0.168154,-0.168481,-0.030766,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_australis","SRR4010580",0.076757,0.168831,-0.167424,0.112775,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010581",0.0534956,0.173264,-0.073681,-0.0780796,"A. australis","Te Anau Is, ex Murchison Mountains, Fiordland",-45.19,167.62
+"kiwi_australis","SRR4010582",0.0700012,0.15848,-0.136577,-0.0425993,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_australis","SRR4010583",0.07201,0.192247,-0.140688,0.0234479,"A. australis","Lake Thomson, Fiordland",-45.03,167.54
+"kiwi_australis","SRR4010584",0.0889751,0.178956,-0.212594,0.100006,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010585",0.0894547,0.198246,-0.210951,0.138304,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010586",0.0752198,0.171864,-0.184167,0.0964291,"A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84
+"kiwi_australis","SRR4010587",0.00917566,0.138163,0.150824,-0.255756,"A. australis","Deep Cove, Fiordland",-45.48,167.17
+"kiwi_australis","SRR4010589",-0.00862757,0.143026,0.483228,0.467199,"A. australis","Cormorant River, Resolution Is, Fiordland",-45.68,166.64
+"kiwi_australis","SRR4010591",-0.00961785,0.110018,0.263335,-0.184705,"A. australis","Cavendish River, Fiordland",-46.16,166.91
+"kiwi_australis","SRR4010592",0.0136806,0.148274,0.207733,-0.299925,"A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07
+"kiwi_australis","SRR4010593",0.0182143,0.151278,0.158515,-0.304156,"A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07
+"kiwi_australis","SRR4010594",-0.00468979,0.145771,0.464879,0.452736,"A. australis","Resolution Is, Fiordland",-45.68,166.64
+"kiwi_australis","SRR4010595",0.0165024,0.124844,0.175962,-0.329866,"A. australis","Burt Flat, Supper Cove, Fiordland",-45.7,167.01
+"kiwi_australis","SRR4010596",0.0148888,0.134057,0.169167,-0.290591,"A. australis","Bridge, Supper Cove, Fiordland",-45.69,166.97
+"kiwi_australis","SRR4010597",-0.25462,-0.0865413,-0.0428149,0.0225806,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.927,167.803
+"kiwi_australis","SRR4010598",-0.254844,-0.0819905,-0.0338269,0.018857,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.922,167.805
+"kiwi_australis","SRR4010599",-0.255409,-0.0862597,-0.0396683,0.0177831,"A. australis","Mason Bay, Stewart Is",-46.924,167.803
+"kiwi_australis","SRR4010600",-0.223954,-0.0888161,-0.0461498,-0.0115639,"A. australis","Stewart Is/Rakiura",-46.926,167.792
+"kiwi_australis","SRR4010602",-0.236861,-0.0975563,-0.0572116,-0.00270177,"A. australis","Mason Bay, Stewart Is",-46.927,167.796
+"kiwi_australis","SRR4010603",-0.253962,-0.100608,-0.0580411,-0.00847314,"A. australis","Mason Bay, Stewart Is",-46.924,167.798
+"kiwi_australis","SRR4010604",-0.246887,-0.0980766,-0.0549283,0.00324301,"A. australis","Mason Bay, Stewart Is",-46.926,167.797
+"kiwi_australis","SRR4010606",-0.263126,-0.0911618,-0.0487744,0.0167977,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.924,167.798
+"kiwi_australis","SRR4010607",-0.247846,-0.0821776,-0.0360754,0.0308195,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808
+"kiwi_australis","SRR4010608",-0.260433,-0.0875591,-0.0449002,0.0393679,"A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808
+"kiwi_mantelli","SRR4010517",0.0995874,-0.282932,0.242814,0.0182095,"A. mantelli","Waitangi Forest",-35.255,174.025
+"kiwi_mantelli","SRR4010518",0.0770007,-0.193416,0.180541,-0.0920584,"A. mantelli","Glenbervie",-35.62,174.35
+"kiwi_mantelli","SRR4010519",0.0977306,-0.263711,0.227207,-0.0922445,"A. mantelli","Trounson",-35.725,173.64
+"kiwi_mantelli","SRR4010520",0.110978,-0.264041,0.205542,0.278411,"A. mantelli","Waitangi Forest",-35.255,174.025
+"kiwi_mantelli","SRR4010521",0.0836497,-0.219448,0.191198,-0.0798318,"A. mantelli","Waipoua",-35.62,173.55
+"kiwi_mantelli","SRR4010522",-0.235626,0.11694,0.112609,-0.100099,"A. mantelli","Purua",-35.635,174.135
+"kiwi_mantelli","SRR4010523",0.0930697,-0.24631,0.208868,-0.0915838,"A. mantelli","Purua",-35.635,174.135
+"kiwi_mantelli","SRR4010525",0.115849,-0.216715,0.155966,0.230175,"A. mantelli","Trounson",-35.725,173.64
+"kiwi_mantelli","SRR4010526",0.225379,0.178698,0.0196338,-0.164275,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010527",0.243911,0.231894,-0.0161458,0.0431202,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010528",0.285037,0.273568,0.0166275,-0.163293,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010529",0.24384,0.225264,-0.0309583,0.11281,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010530",0.25593,0.22505,-0.010622,0.074047,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010531",0.212716,0.174817,-0.0416718,0.189533,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010532",0.246388,0.237089,0.00827185,-0.182384,"A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75
+"kiwi_mantelli","SRR4010533",-0.236981,0.147338,0.0726854,0.337084,"A. mantelli","near Minginui, Whirinaki Forest",-38.665,176.755
+"kiwi_mantelli","SRR4010534",-0.231986,0.104092,0.118909,-0.152287,"A. mantelli","near Whirinaki River, Whirinaki Forest,Okahu Valley",-38.68,176.815
+"kiwi_mantelli","SRR4010536",-0.263488,0.127765,0.149768,-0.147348,"A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165
+"kiwi_mantelli","SRR4010537",-0.216803,0.0905541,0.0680038,-0.0710779,"A. mantelli","Te Rata Bay, Lake Waikaremoana, Urewera National Park",-38.763,177.017
+"kiwi_mantelli","SRR4010538",-0.218275,0.121546,0.0374002,0.261315,"A. mantelli","Waikopiro Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.755,177.066
+"kiwi_mantelli","SRR4010539",-0.247166,0.113186,0.106576,-0.122339,"A. mantelli","Tapuaenui Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.735,177.05
+"kiwi_mantelli","SRR4010540",-0.256859,0.113154,0.108646,-0.134277,"A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165
+"kiwi_mantelli","SRR4010541",-0.210213,0.130182,0.0603973,0.250985,"A. mantelli","Urewera Nat Park",-38.73,177.15
+"kiwi_mantelli","SRR4010542",-0.0412022,-0.117912,-0.270404,-0.242004,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_mantelli","SRR4010543",-0.0390734,-0.134234,-0.259603,-0.255245,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_mantelli","SRR4010544",-0.0432188,-0.130174,-0.267912,-0.215052,"A. mantelli","Aotuhia, Okara Forest",-39.25,174.76
+"kiwi_mantelli","SRR4010545",-0.0278776,-0.122621,-0.33841,0.183445,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15
+"kiwi_mantelli","SRR4010547",-0.0324646,-0.13187,-0.229642,-0.225376,"A. mantelli","Stratford, New Plymouth",-39.33,174.55
+"kiwi_mantelli","SRR4010548",-0.0281486,-0.122942,-0.326528,0.161099,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15
+"kiwi_mantelli","SRR4010549",-0.0183353,-0.0635715,-0.187227,0.198662,"A. mantelli","Tongariro Forest, Tongariro National Park",-39.05,175.48
+"kiwi_mantelli","SRR4010550",-0.0433476,-0.101241,-0.312541,0.191882,"A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15

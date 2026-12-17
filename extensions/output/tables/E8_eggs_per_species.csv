@@ -1,0 +1,7 @@
+"dataset","flight_status","n_species","eggs_median","eggs_q1","eggs_q3","eggs_min","eggs_max"
+"montgomerie","diving",17,10,7,10,1,13
+"montgomerie","terrestrial",12,3.5,2.75,4,1,8
+"montgomerie","volant",917,3,2,5,0,739
+"stoddard","diving",9,3,1,5,1,7
+"stoddard","terrestrial",8,2.5,1.75,3,1,6
+"stoddard","volant",1371,8,3,27.5,1,1139

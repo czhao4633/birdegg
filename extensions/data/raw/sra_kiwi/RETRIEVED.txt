@@ -1,0 +1,3 @@
+Downloaded: 2026-12-16
+Reads: ENA, BioProject PRJNA338056, all runs except Apteryx rowi (83 files); MD5 checked against ena_filereport_PRJNA338056.tsv
+Reference: NCBI https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/417/845/GCF_036417845.1_bAptMan1.hap1/GCF_036417845.1_bAptMan1.hap1_genomic.fna.gz (MD5 a4d20f76fa93a8d4d594562038c49cf7, checked)

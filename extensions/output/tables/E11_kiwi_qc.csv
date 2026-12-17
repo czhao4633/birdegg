@@ -1,0 +1,16 @@
+"dataset","step","n_individuals","n_snps"
+"kiwi_all","input: biallelic SNPs, QUAL >= 30, genotype depth >= 5",83,230224
+"kiwi_all","SNP missing in <= 20% of individuals",83,55198
+"kiwi_all","individuals with <= 50% missing genotypes",81,55198
+"kiwi_all","minor allele frequency >= 0.05",81,24565
+"kiwi_all","SNPs >= 1,000 bp apart",81,13211
+"kiwi_australis","input: biallelic SNPs, QUAL >= 30, genotype depth >= 5",39,230224
+"kiwi_australis","SNP missing in <= 20% of individuals",39,53379
+"kiwi_australis","individuals with <= 50% missing genotypes",37,53379
+"kiwi_australis","minor allele frequency >= 0.05",37,10329
+"kiwi_australis","SNPs >= 1,000 bp apart",37,6892
+"kiwi_mantelli","input: biallelic SNPs, QUAL >= 30, genotype depth >= 5",31,230224
+"kiwi_mantelli","SNP missing in <= 20% of individuals",31,67903
+"kiwi_mantelli","individuals with <= 50% missing genotypes",31,67903
+"kiwi_mantelli","minor allele frequency >= 0.05",31,12652
+"kiwi_mantelli","SNPs >= 1,000 bp apart",31,7961

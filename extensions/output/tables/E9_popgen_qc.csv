@@ -1,0 +1,25 @@
+"dataset","step","n_individuals","n_snps","n_rad_loci"
+"rockhopper","input (biallelic SNPs, selected individuals)",93,14226,NA
+"rockhopper","SNP missing in <= 20% of individuals",93,14226,NA
+"rockhopper","minor allele frequency >= 0.05",93,4724,3198
+"rockhopper","one random SNP per RAD locus",93,3198,3198
+"rockhopper_cf","input (biallelic SNPs, selected individuals)",69,14226,NA
+"rockhopper_cf","SNP missing in <= 20% of individuals",69,14226,NA
+"rockhopper_cf","minor allele frequency >= 0.05",69,4302,2978
+"rockhopper_cf","one random SNP per RAD locus",69,2978,2978
+"adelie","input (biallelic SNPs, selected individuals)",87,3873,NA
+"adelie","SNP missing in <= 20% of individuals",87,3873,NA
+"adelie","minor allele frequency >= 0.01",87,3873,3873
+"adelie","one SNP per RAD locus (already)",87,3873,3873
+"chinstrap","input (biallelic SNPs, selected individuals)",44,12921,NA
+"chinstrap","SNP missing in <= 20% of individuals",44,12921,NA
+"chinstrap","minor allele frequency >= 0.01",44,12878,12878
+"chinstrap","one SNP per RAD locus (already)",44,12878,12878
+"gentoo","input (biallelic SNPs, selected individuals)",69,10560,NA
+"gentoo","SNP missing in <= 20% of individuals",69,10560,NA
+"gentoo","minor allele frequency >= 0.01",69,10326,10326
+"gentoo","one SNP per RAD locus (already)",69,10326,10326
+"gentoo_neutral","input (biallelic SNPs, selected individuals)",69,10108,NA
+"gentoo_neutral","SNP missing in <= 20% of individuals",69,10108,NA
+"gentoo_neutral","minor allele frequency >= 0.01",69,9874,9874
+"gentoo_neutral","one SNP per RAD locus (already)",69,9874,9874

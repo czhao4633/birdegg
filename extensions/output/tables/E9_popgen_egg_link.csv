@@ -1,0 +1,7 @@
+"species","genomic_dataset","birdtree_tip","montgomerie_eggs","montgomerie_eggs_with_locality","stoddard_eggs","genomic_individuals","genomic_colonies"
+"Eudyptes moseleyi","rockhopper",TRUE,10,0,0,24,2
+"Eudyptes chrysocome","rockhopper",TRUE,10,0,5,30,3
+"Eudyptes filholi","rockhopper",FALSE,0,0,0,39,4
+"Pygoscelis adeliae","adelie",TRUE,10,0,7,87,9
+"Pygoscelis antarcticus","chinstrap",TRUE,10,0,1,44,5
+"Pygoscelis papua","gentoo",TRUE,10,0,5,69,6

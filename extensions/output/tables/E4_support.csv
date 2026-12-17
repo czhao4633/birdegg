@@ -1,0 +1,37 @@
+"trait","group","scenario","scenario_label","sum_log_density","delta_vs_S0"
+"elongation","all (6)","S0","Unchanged OU",-7.4,0
+"elongation","all (6)","S1","Released (BM)",-7.9,-0.503
+"elongation","all (6)","S2","Shift = HWI benchmark",-7.44,-0.0416
+"elongation","all (6)","S3","Shift = 0.75 SD",-7.7,-0.304
+"elongation","diving (2)","S0","Unchanged OU",-2.82,0
+"elongation","diving (2)","S1","Released (BM)",-2.87,-0.0529
+"elongation","diving (2)","S2","Shift = HWI benchmark",-2.77,0.0525
+"elongation","diving (2)","S3","Shift = 0.75 SD",-2.62,0.197
+"elongation","terrestrial (4)","S0","Unchanged OU",-4.58,0
+"elongation","terrestrial (4)","S1","Released (BM)",-5.03,-0.45
+"elongation","terrestrial (4)","S2","Shift = HWI benchmark",-4.67,-0.0941
+"elongation","terrestrial (4)","S3","Shift = 0.75 SD",-5.08,-0.5
+"pointedness","all (6)","S0","Unchanged OU",-6.75,0
+"pointedness","all (6)","S1","Released (BM)",-7.58,-0.829
+"pointedness","all (6)","S2","Shift = HWI benchmark",-6.95,-0.194
+"pointedness","all (6)","S3","Shift = 0.75 SD",-7.22,-0.47
+"pointedness","diving (2)","S0","Unchanged OU",-1.21,0
+"pointedness","diving (2)","S1","Released (BM)",-1.5,-0.288
+"pointedness","diving (2)","S2","Shift = HWI benchmark",-1.24,-0.0313
+"pointedness","diving (2)","S3","Shift = 0.75 SD",-1.29,-0.0876
+"pointedness","terrestrial (4)","S0","Unchanged OU",-5.54,0
+"pointedness","terrestrial (4)","S1","Released (BM)",-6.09,-0.541
+"pointedness","terrestrial (4)","S2","Shift = HWI benchmark",-5.71,-0.163
+"pointedness","terrestrial (4)","S3","Shift = 0.75 SD",-5.93,-0.382
+"polar_asym","all (6)","S0","Unchanged OU",-7.21,0
+"polar_asym","all (6)","S1","Released (BM)",-8.94,-1.74
+"polar_asym","all (6)","S2","Shift = HWI benchmark",-7.34,-0.134
+"polar_asym","all (6)","S3","Shift = 0.75 SD",-7.63,-0.426
+"polar_asym","diving (2)","S0","Unchanged OU",-1.91,0
+"polar_asym","diving (2)","S1","Released (BM)",-2.4,-0.493
+"polar_asym","diving (2)","S2","Shift = HWI benchmark",-1.99,-0.0807
+"polar_asym","diving (2)","S3","Shift = 0.75 SD",-2.12,-0.214
+"polar_asym","terrestrial (4)","S0","Unchanged OU",-5.3,0
+"polar_asym","terrestrial (4)","S1","Released (BM)",-6.54,-1.25
+"polar_asym","terrestrial (4)","S2","Shift = HWI benchmark",-5.35,-0.053
+"polar_asym","terrestrial (4)","S3","Shift = 0.75 SD",-5.51,-0.212

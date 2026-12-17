@@ -1,0 +1,13 @@
+"dataset","flight_status","island","n","share"
+"montgomerie","volant",FALSE,860,0.961
+"montgomerie","volant",TRUE,35,0.0391
+"montgomerie","terrestrial",FALSE,7,0.583
+"montgomerie","terrestrial",TRUE,5,0.417
+"montgomerie","diving",FALSE,10,0.588
+"montgomerie","diving",TRUE,7,0.412
+"stoddard","volant",FALSE,1309,0.977
+"stoddard","volant",TRUE,31,0.0231
+"stoddard","terrestrial",FALSE,6,0.75
+"stoddard","terrestrial",TRUE,2,0.25
+"stoddard","diving",FALSE,8,0.889
+"stoddard","diving",TRUE,1,0.111

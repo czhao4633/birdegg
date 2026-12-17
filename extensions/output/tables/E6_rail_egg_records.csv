@@ -1,0 +1,188 @@
+"birdtree_name","role","gbifID","institution","catalog","preparations","life_stage","individual_count","remarks","country","year","egg","possible"
+"Atlantisia_rogersi","flightless","4075087219","NHMUK","NHMUK E/2023.1.2",NA,NA,"1","NA {""subDepartment"": ""LS Birds"", ""created"": ""2023-03-20T10:55:19+00:00"", ""determinationNames"": ""Atlantisia rogersi"", ""gbifID"": ""4075087219"", ""gbifIssue"": ""MODIFIED_DATE_INVALID | INSTITUTION_MATCH_FUZZY | INSTITUTION_COLLECTION_MISMATCH"", ""associatedMediaCount"": null, ""barcode"": null, ""preservative"": null, ""determinationFiledAs"": null, ""project"": null, ""donorName"": ""Michael Fraser"", ""collectionKind"": ""Egg"", ""registrationCode"": null, ""chronostratigraphy"": null, ""kindOfCollection"": ""dry"", ""kindOfObject"": ""egg"", ""lithostratigraphy"": null, ""catalogueDescription"": null, ""expedition"": null, ""collectionName"": null, ""plantDescription"": null, ""vessel"": null, ""clutchSize"": null, ""exsiccata"": null, ""exsiccataNumber"": null, ""setMark"": null, ""currentScientificName"": null, ""suborder"": null, ""superfamily"": null, ""subfamily"": null, ""partType"": null, ""populationCode"": null, ""observedWeight"": null, ""preparationType"": null, ""resuspendedIn"": null, ""extractionMethod"": null, ""totalVolume"": null, ""mine"": null, ""mineralComplex"": null}",NA,"1982",TRUE,FALSE
+"Atlantisia_rogersi","flightless","1291374988","NHMUK","NHMUK E/2012.3.1",NA,"Egg",NA,"NA {""subDepartment"": ""LS Birds"", ""created"": ""2012-05-08T15:05:52+00:00"", ""determinationNames"": ""Atlantisia rogersi"", ""gbifID"": ""1291374988"", ""gbifIssue"": ""MODIFIED_DATE_INVALID | INSTITUTION_MATCH_FUZZY | INSTITUTION_COLLECTION_MISMATCH"", ""associatedMediaCount"": null, ""barcode"": ""012457233"", ""preservative"": null, ""determinationFiledAs"": null, ""project"": null, ""donorName"": ""Dr Leslie B. Bartlet"", ""collectionKind"": ""Egg"", ""registrationCode"": ""AVEA"", ""chronostratigraphy"": null, ""kindOfCollection"": ""dry"", ""kindOfObject"": ""egg"", ""lithostratigraphy"": null, ""catalogueDescription"": null, ""expedition"": null, ""collectionName"": null, ""plantDescription"": null, ""vessel"": ""SS Empress of France"", ""clutchSize"": ""1"", ""exsiccata"": null, ""exsiccataNumber"": null, ""setMark"": null, ""currentScientificName"": null, ""suborder"": null, ""superfamily"": null, ""subfamily"": null, ""partType"": null, ""populationCode"": null, ""observedWeight"": null, ""preparationType"": null, ""resuspendedIn"": null, ""extractionMethod"": null, ""totalVolume"": null, ""mine"": null, ""mineralComplex"": null}",NA,"1928",TRUE,FALSE
+"Dryolimnas_cuvieri","flightless","727843284","WFVZ","74145","eggs",NA,NA,"3 eggs missing. Additional data on card. {""clutchSize"":""4"", ""incubation"":""Fresh"" }","Madagascar","1972",TRUE,FALSE
+"Dryolimnas_cuvieri","flightless","727843283","WFVZ","147765","eggs","Unknown",NA,"Additional data on card. {""clutchSize"":""2"", ""incubation"":""Not recorded"" }","Madagascar","1932",TRUE,FALSE
+"Dryolimnas_cuvieri","flightless","1318177163","USNM","USNM B26181","Egg(s)",NA,"2","NA NA","Seychelles","1892",TRUE,FALSE
+"Dryolimnas_cuvieri","flightless","1320002262","USNM","USNM B26178","Egg(s)",NA,"4","NA NA","Seychelles","1892",TRUE,FALSE
+"Fulica_gigantea","flightless","727852125","WFVZ","52966","eggs",NA,NA,"Additional notes on card {""clutchSize"":""1"", ""incubation"":""Fresh"" }","Chile","1964",TRUE,FALSE
+"Fulica_gigantea","flightless","727852131","WFVZ","150259","eggs",NA,NA,"Additional notes on card {""clutchSize"":""1"" }","Peru","1960",TRUE,FALSE
+"Fulica_gigantea","flightless","727852133","WFVZ","53632","eggs",NA,NA,"Additional notes on card {""clutchSize"":""1"" }","Chile","1952",TRUE,FALSE
+"Fulica_gigantea","flightless","727852134","WFVZ","53630","eggs",NA,NA,"Additional notes on card {""clutchSize"":""3"" }","Chile","1952",TRUE,FALSE
+"Fulica_gigantea","flightless","727852126","WFVZ","150414","eggs",NA,NA,"Additional notes on card {""clutchSize"":""3"" }","Chile","1945",TRUE,FALSE
+"Fulica_gigantea","flightless","727852128","WFVZ","53629","eggs",NA,NA,"Additional notes on card {""clutchSize"":""2"", ""incubation"":""Fresh"" }","Chile","1943",TRUE,FALSE
+"Fulica_gigantea","flightless","727852129","WFVZ","53628","eggs",NA,NA,"Additional notes on card {""clutchSize"":""3"", ""incubation"":""Fresh"" }","Chile","1943",TRUE,FALSE
+"Fulica_gigantea","flightless","727852130","WFVZ","53627","eggs",NA,NA,"Additional notes on card {""clutchSize"":""4"", ""incubation"":""Fresh"" }","Chile","1943",TRUE,FALSE
+"Fulica_gigantea","flightless","727852135","WFVZ","147440","eggs",NA,NA,"Additional notes on card {""clutchSize"":""2"" }","Argentina",NA,TRUE,FALSE
+"Fulica_gigantea","flightless","727852136","WFVZ","147441","eggs",NA,NA,"Additional notes on card {""clutchSize"":""1"" }","Argentina",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","500969364","SAMA","B36121","Egg clutch",NA,NA,"NA NA","Australia","1980",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019080","ANWC","E03130","Egg(s)",NA,NA,"NA NA","Australia","1980",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019098","ANWC","E13606","Egg(s)",NA,NA,"NA NA","Australia","1979",TRUE,FALSE
+"Gallinula_mortierii","flightless","5131210615","ANWC","E25361","Egg(s)",NA,NA,"NA NA","Australia","1978",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019081","ANWC","E06934","Egg(s)",NA,NA,"NA NA","Australia","1977",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935735302","ANWC","E16331","Egg(s)",NA,NA,"NA NA","Australia","1975",TRUE,FALSE
+"Gallinula_mortierii","flightless","5131213686","ANWC","E25357","Egg(s)",NA,NA,"NA NA","Australia","1975",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019097","ANWC","E11250","Egg(s)",NA,NA,"NA NA","Australia","1974",TRUE,FALSE
+"Gallinula_mortierii","flightless","5131213132","ANWC","E26749","Egg(s)",NA,NA,"NA NA","Australia","1974",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935735880","ANWC","E16328","Egg(s)",NA,NA,"NA NA","Australia","1973",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019096","ANWC","E11249","Egg(s)",NA,NA,"NA NA","Australia","1969",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982890","SAMA","B41245","Egg clutch",NA,NA,"NA NA","Australia","1969",TRUE,FALSE
+"Gallinula_mortierii","flightless","5131213616","ANWC","E25358","Egg(s)",NA,NA,"NA NA","Australia","1969",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982893","SAMA","B41246","Egg clutch",NA,NA,"NA NA","Australia","1969",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019079","ANWC","E03128","Egg(s)",NA,NA,"NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","3901862006","WAM","A39491","Egg; Dry",NA,"8","NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272839735","NMV","BE7666","Egg|Dry",NA,"1","NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272840581","NMV","BE8285","Egg|Dry",NA,"6","NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982887","SAMA","B41244","Egg clutch",NA,NA,"NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","501005695","SAMA","B49997","Egg clutch",NA,NA,"NA NA","Australia","1968",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019082","ANWC","E06935","Egg(s)",NA,NA,"NA NA","Australia","1967",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019083","ANWC","E06936","Egg(s)",NA,NA,"NA NA","Australia","1967",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019084","ANWC","E06937","Egg(s)",NA,NA,"NA NA","Australia","1967",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019085","ANWC","E06938","Egg(s)",NA,NA,"NA NA","Australia","1967",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019086","ANWC","E06939","Egg(s)",NA,NA,"NA NA","Australia","1967",TRUE,FALSE
+"Gallinula_mortierii","flightless","686507009","ANWC","E02540","Egg(s)",NA,NA,"NA NA","Australia","1966",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019087","ANWC","E06940","Egg(s)",NA,NA,"NA NA","Australia","1966",TRUE,FALSE
+"Gallinula_mortierii","flightless","3901927845","WAM","A39499","Egg; Dry",NA,"8","NA NA","Australia","1965",TRUE,FALSE
+"Gallinula_mortierii","flightless","3901896526","WAM","A39494","Egg; Dry",NA,"7","NA NA","Australia","1965",TRUE,FALSE
+"Gallinula_mortierii","flightless","686507029","ANWC","E03129","Egg(s)",NA,NA,"NA NA","Australia","1965",TRUE,FALSE
+"Gallinula_mortierii","flightless","686507008","ANWC","E02539","Egg(s)",NA,NA,"NA NA","Australia","1964",TRUE,FALSE
+"Gallinula_mortierii","flightless","3901959611","WAM","A39327","Egg; Dry",NA,"5","NA NA","Australia","1963",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935735848","ANWC","E16338","Egg(s)",NA,NA,"NA NA","Australia","1961",TRUE,FALSE
+"Gallinula_mortierii","flightless","501005691","SAMA","B49996","Egg clutch",NA,NA,"NA NA","Australia","1960",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019092","ANWC","E06945","Egg(s)",NA,NA,"NA NA","Australia","1960",TRUE,FALSE
+"Gallinula_mortierii","flightless","500948859","SAMA","B28150","Egg clutch",NA,NA,"NA NA","Australia","1958",TRUE,FALSE
+"Gallinula_mortierii","flightless","500948862","SAMA","B28151","Egg clutch",NA,NA,"NA NA","Australia","1958",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019090","ANWC","E06943","Egg(s)",NA,NA,"NA NA","Australia","1957",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019078","ANWC","E03127","Egg(s)",NA,NA,"NA NA","Australia","1957",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982883","SAMA","B41243","Egg clutch",NA,NA,"NA NA","Australia","1957",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935735888","ANWC","E16314","Egg(s)",NA,NA,"NA NA","Australia","1957",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935734058","ANWC","E16330","Egg(s)",NA,NA,"NA NA","Australia","1957",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982882","SAMA","B41242","Egg clutch",NA,NA,"NA NA","Australia","1952",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982877","SAMA","B41240","Egg clutch",NA,NA,"NA NA","Australia","1950",TRUE,FALSE
+"Gallinula_mortierii","flightless","500982879","SAMA","B41241","Egg clutch",NA,NA,"NA NA","Australia","1950",TRUE,FALSE
+"Gallinula_mortierii","flightless","501005689","SAMA","B49995","Egg clutch",NA,NA,"NA NA","Australia","1949",TRUE,FALSE
+"Gallinula_mortierii","flightless","5131209656","ANWC","E26737","Egg(s)",NA,NA,"NA NA","Australia","1948",TRUE,FALSE
+"Gallinula_mortierii","flightless","1935733597","ANWC","E16335","Egg(s)",NA,NA,"NA NA","Australia","1948",TRUE,FALSE
+"Gallinula_mortierii","flightless","2806813410","ANWC","E22351","Egg(s)",NA,NA,"NA NA","Australia","1946",TRUE,FALSE
+"Gallinula_mortierii","flightless","1066184737","QM","O18762","Egg(s)",NA,NA,"NA NA","Australia","1930",TRUE,FALSE
+"Gallinula_mortierii","flightless","500940082","SAMA","B25027","Egg clutch",NA,NA,"NA NA","Australia","1926",TRUE,FALSE
+"Gallinula_mortierii","flightless","727850484","WFVZ","141553","eggs",NA,NA,"Original Data Lost {""clutchSize"":""6"" }","Australia","1919",TRUE,FALSE
+"Gallinula_mortierii","flightless","4527215822","ANSP",NA,"egg",NA,NA,"NA NA","Australia","1919",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019088","ANWC","E06941","Egg(s)",NA,NA,"NA NA","Australia","1919",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019099","ANWC","E15119","Egg(s)",NA,NA,"NA NA","Australia","1919",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272841847","NMV","BE9609","Egg|Dry",NA,"8","NA NA","Australia","1915",TRUE,FALSE
+"Gallinula_mortierii","flightless","500913558","SAMA","B14335","Egg clutch",NA,NA,"NA NA","Australia","1915",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272841905","NMV","BE9611","Egg|Dry",NA,"7","NA NA","Australia","1912",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019091","ANWC","E06944","Egg(s)",NA,NA,"NA NA","Australia","1911",TRUE,FALSE
+"Gallinula_mortierii","flightless","1066191739","QM","O25116","Egg(s)",NA,NA,"NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019077","ANWC","E02167","Egg(s)",NA,NA,"NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019089","ANWC","E06942","Egg(s)",NA,NA,"NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019100","ANWC","E18101","Egg(s)",NA,NA,"NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272834569","NMV","BE204","Egg|Dry",NA,"7","NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","4892686985","NMV","BE20724","Egg|Dry",NA,"28","NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","727850483","WFVZ","43140","eggs",NA,NA,"Additional notes on card {""clutchSize"":""6"" }","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","731960637","WAM","A9936","Eggs",NA,"1","NA NA","Australia","1910",TRUE,FALSE
+"Gallinula_mortierii","flightless","727850482","WFVZ","43138","eggs",NA,NA,"NA {""clutchSize"":""5"" }","Australia","1909",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019095","ANWC","E09285","Egg(s)",NA,NA,"NA NA","Australia","1908",TRUE,FALSE
+"Gallinula_mortierii","flightless","500921272","SAMA","B17459","Egg clutch",NA,NA,"NA NA","Australia","1906",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019094","ANWC","E08650","Egg(s)",NA,NA,"NA NA","Australia","1905",TRUE,FALSE
+"Gallinula_mortierii","flightless","727850485","WFVZ","141517","eggs",NA,NA,"Original Data Lost {""clutchSize"":""5"" }","Australia","1905",TRUE,FALSE
+"Gallinula_mortierii","flightless","4527217110","ANSP",NA,"egg",NA,NA,"NA NA","Australia","1905",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019093","ANWC","E06946","Egg(s)",NA,NA,"NA NA","Australia","1898",TRUE,FALSE
+"Gallinula_mortierii","flightless","1319844768","USNM","USNM B34598","Egg(s)",NA,"5","NA NA","Australia","1898",TRUE,FALSE
+"Gallinula_mortierii","flightless","500953706","SAMA","B30248","Egg clutch",NA,NA,"NA NA","Australia","1895",TRUE,FALSE
+"Gallinula_mortierii","flightless","500974125","SAMA","B3806","Egg clutch",NA,NA,"NA NA","Australia","1894",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272841885","NMV","BE9610","Egg|Dry",NA,"6","NA NA","Australia","1894",TRUE,FALSE
+"Gallinula_mortierii","flightless","3749254329","SAMA","B61168","Egg clutch",NA,NA,"NA NA","Australia","1893",TRUE,FALSE
+"Gallinula_mortierii","flightless","1272831324","NMV","BE14637","Egg|Dry",NA,"2","NA NA","Australia","1885",TRUE,FALSE
+"Gallinula_mortierii","flightless","332019071","ANWC","E00861","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","332019072","ANWC","E00880","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","332019073","ANWC","E00885","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691369974","SAMA","B10187","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691369976","SAMA","B10188","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691387421","SAMA","B16571","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691387852","SAMA","B16750","Egg clutch",NA,NA,"NA NA",NA,NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691393808","SAMA","B19058","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","691428860","SAMA","B33253","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","727857076","WFVZ","178878","eggs","Unknown",NA,"1 egg added to clutch as per Clemency Fisher, Apr 2014. {""clutchSize"":""4"", ""incubation"":""Not recorded"" }","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731930909","WAM","A1625","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947140","WAM","A3131","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947151","WAM","A3132","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947162","WAM","A3133","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947173","WAM","A3134","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947182","WAM","A3135","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947193","WAM","A3136","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","731947203","WAM","A3137","Eggs",NA,"1","NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","1066176598","QM","O1140","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","1066188190","QM","O2190","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","3024480531","RBINS","45528","container type: plateau-caisse; preservation method: dry","Egg","1","NA NA",NA,NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","3025708509","RBINS-Scientific Heritage","45528","container type: plateau-caisse; preservation method: dry","Egg",NA,"NA NA",NA,NA,TRUE,FALSE
+"Gallinula_mortierii","flightless","4527333262","ANSP",NA,"egg",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268728794","AK","LB325","egg (or clutch)",NA,NA,"NA NA","New Zealand","1942",TRUE,FALSE
+"Gallirallus_australis","flightless","1503375230","YPM","YPM ORN 149124","egg (intact)",NA,"2","ORN number 149124; accn=YPM.06777 { ""irn"": ""1773446"", ""media"": ""743483:3509ff0b-15e7-4c53-ad45-7eb74d053c19"", ""mm_repository_id"": ""743483"", ""solr_long_lat"": ""176.816667,-39.416667"" }","New Zealand","1923",TRUE,FALSE
+"Gallirallus_australis","flightless","1322055462","USNM","USNM B36336","Egg(s)",NA,"1","NA NA","unknown or invalid","1922",TRUE,FALSE
+"Gallirallus_australis","flightless","1268731053","AK","LB354","egg (or clutch)",NA,NA,"NA NA","New Zealand","1912",TRUE,FALSE
+"Gallirallus_australis","flightless","1268727264","AK","LB9567","egg (or clutch)",NA,NA,"NA NA","New Zealand","1893",TRUE,FALSE
+"Gallirallus_australis","flightless","1318715603","USNM","USNM B17257","Egg(s)",NA,"1","NA NA","New Zealand","1874",TRUE,FALSE
+"Gallirallus_australis","flightless","727843291","WFVZ","150320","eggs","Unknown",NA,"Additional data on card (in French) {""clutchSize"":""3"", ""incubation"":""Not recorded"" }","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","785965559","CM","E10187","eggs|partial clutch",NA,"1","SOURCE: NATIONAL AVIARY IN PITTSBURGH, 1989. NA",NA,NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268724025","AK","LB283","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268726452","AK","LB9484","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268727601","AK","LB477","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268728491","AK","LB343","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268729621","AK","LB9568","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268731335","AK","LB9569","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268731662","AK","LB326","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1268736471","AK","LB13355","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","1291443623","NHMUK","E/2000.16.482",NA,"Egg","1","NA {""subDepartment"": ""LS Birds"", ""created"": ""2007-05-28T02:30:54+00:00"", ""determinationNames"": ""Gallirallus australis hectori"", ""gbifID"": ""1291443623"", ""gbifIssue"": ""MODIFIED_DATE_INVALID | INSTITUTION_MATCH_FUZZY | INSTITUTION_COLLECTION_MISMATCH"", ""associatedMediaCount"": null, ""barcode"": ""012394946"", ""preservative"": null, ""determinationFiledAs"": ""Yes"", ""project"": null, ""donorName"": null, ""collectionKind"": ""Egg"", ""registrationCode"": ""AV"", ""chronostratigraphy"": null, ""kindOfCollection"": null, ""kindOfObject"": ""egg"", ""lithostratigraphy"": null, ""catalogueDescription"": null, ""expedition"": null, ""collectionName"": null, ""plantDescription"": null, ""vessel"": null, ""clutchSize"": ""1"", ""exsiccata"": null, ""exsiccataNumber"": null, ""setMark"": null, ""currentScientificName"": null, ""suborder"": null, ""superfamily"": null, ""subfamily"": null, ""partType"": null, ""populationCode"": null, ""observedWeight"": null, ""preparationType"": null, ""resuspendedIn"": null, ""extractionMethod"": null, ""totalVolume"": null, ""mine"": null, ""mineralComplex"": null}","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","2434004522",NA,"RMNH.AVES.180115","egg (air dried)","Egg","3","NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","2434180339",NA,"ZMA.AVES.50858","egg (air dried)","Egg","1","NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_australis","flightless","4405858259","AK","LB15736","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Gallirallus_sylvestris","flightless","691437468","SAMA","B36866","Egg clutch",NA,NA,"NA NA","Australia","1981",TRUE,FALSE
+"Gallirallus_sylvestris","flightless","1066186908","QM","O20776","Egg(s)",NA,NA,"NA NA","Australia","1980",TRUE,FALSE
+"Gallirallus_sylvestris","flightless","1272834132","NMV","BE181","Egg|Dry",NA,"2","NA NA","Australia","1909",TRUE,FALSE
+"Gallirallus_sylvestris","flightless","691437472","SAMA","B36867","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallirallus_sylvestris","flightless","1066185877","QM","O19844","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallirallus_sylvestris","flightless","1066186912","QM","O20777","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Gallirallus_sylvestris","flightless","1066186933","QM","O20778","Egg(s)",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268736765","AK","LB13621","egg (or clutch)",NA,NA,"NA NA","New Zealand","2007",TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268734675","AK","LB11559","egg (or clutch)",NA,NA,"NA NA","New Zealand","1999",TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268734679","AK","LB11561","egg (or clutch)",NA,NA,"NA NA","New Zealand","1999",TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268728454","AK","LB3604","egg (or clutch)",NA,NA,"NA NA","New Zealand","1991",TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268729241","AK","LB75","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268731378","AK","LB5566","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268734651","AK","LB11560","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268734669","AK","LB11558","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Porphyrio_hochstetteri","flightless","1268736732","AK","LB13622","egg (or clutch)",NA,NA,"NA NA","New Zealand",NA,TRUE,FALSE
+"Micropygia_schomburgkii","volant reference","4981796999","MZH","http://id.luomus.fi/GBC.39700",NA,"Egg","2","Quality assessment: Unassessed NA","Guyana","1928",TRUE,FALSE
+"Micropygia_schomburgkii","volant reference","4981797012","MZH","http://id.luomus.fi/GBC.39701",NA,"Egg","3","Quality assessment: Unassessed NA","Guyana","1928",TRUE,FALSE
+"Gallinula_melanops","volant reference","727850480","WFVZ","129175","eggs",NA,NA,"Additional notes on card {""clutchSize"":""2"", ""incubation"":""Fresh"" }","Chile","1941",TRUE,FALSE
+"Gallinula_melanops","volant reference","727850478","WFVZ","53654","eggs",NA,NA,"Additional notes on card {""clutchSize"":""4"" }","Chile","1938",TRUE,FALSE
+"Gallinula_melanops","volant reference","727850479","WFVZ","53655","eggs",NA,NA,"Additional notes on card {""clutchSize"":""6"", ""incubation"":""Almost fresh"" }","Chile","1937",TRUE,FALSE
+"Gallinula_melanops","volant reference","727850477","WFVZ","53653","eggs",NA,NA,"Additional notes on card {""clutchSize"":""6"", ""incubation"":""Medium"" }","Chile","1937",TRUE,FALSE
+"Gallinula_melanops","volant reference","1318550698","USNM","USNM B39955","Egg(s)",NA,"4","NA NA","Chile","1934",TRUE,FALSE
+"Gallinula_melanops","volant reference","727850476","WFVZ","53652","eggs",NA,NA,"Additional notes on card {""clutchSize"":""4"" }","Chile","1931",TRUE,FALSE
+"Gallinula_melanops","volant reference","1320834709","USNM","USNM B16372","Egg(s)",NA,"2","NA NA","Chile",NA,TRUE,FALSE
+"Gallinula_melanops","volant reference","1322607941","USNM","USNM B2767","Egg(s)",NA,"3","NA NA","Chile",NA,TRUE,FALSE
+"Gallirallus_owstoni","volant reference","727805545","WFVZ","172264","eggs",NA,NA,"Captive {""clutchSize"":""1"" }","United States of America","1995",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","727805546","WFVZ","172265","eggs",NA,NA,"Captive {""clutchSize"":""1"" }","United States of America","1992",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","727805547","WFVZ","172266","eggs",NA,NA,"Captive {""clutchSize"":""1"" }","United States of America","1992",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","727805549","WFVZ","172268","eggs",NA,NA,"Captive {""clutchSize"":""3"" }","United States of America","1992",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","1318040902","USNM","USNM B48025","Egg(s)",NA,"1","egg was removed from oviduct of USNM 614234 during preparation NA","unknown or invalid","1991",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","1322011873","USNM","USNM 614234","Skeleton: Whole","Adult","1","Egg, USNM 48025, removed from oviduct NA","unknown or invalid","1991",FALSE,TRUE
+"Gallirallus_owstoni","volant reference","727805548","WFVZ","172267","eggs",NA,NA,"Captive {""clutchSize"":""2"" }","United States of America","1991",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","785964336","CM","E10128","eggs|complete clutch",NA,"2","SOURCE: NATIONAL AVIARY IN PITTSBURGH. NA",NA,"1986",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","1317485774","USNM","USNM B40205","Egg(s)",NA,"3","NA NA","unknown or invalid","1945",TRUE,FALSE
+"Gallirallus_owstoni","volant reference","93026854","BPBM","162210","alc emb + egg shell",NA,NA,"NA NA","United States of America",NA,TRUE,FALSE
+"Gallirallus_owstoni","volant reference","93026855","BPBM","162211","alc emb + egg shell",NA,NA,"NA NA","United States of America",NA,TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","731951519","WAM","A35361","Eggs",NA,"1","NA NA","Australia","1995",TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","500913425","SAMA","B14291","Egg clutch",NA,NA,"NA NA","Australia","1919",TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","500917831","SAMA","B16117","Egg clutch",NA,NA,"NA NA","Australia","1906",TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","691485655","SAMA","B5657","Egg clutch",NA,NA,"NA NA",NA,NA,TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","691497144","SAMA","B9914","Egg clutch",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","727857072","WFVZ","178874","eggs","Unknown",NA,"No additional data on card. For date see card. 2 eggs removed from set as per Clemency Fisher Apr 2014, for additional data on locality and collector see Clemency Fisher's notes page 11 (back). {""clutchSize"":""1"", ""incubation"":""Not recorded"" }","Australia",NA,TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","1024284268","WFVZ","189961","eggs","Unknown",NA,"No additonal data on card.  1 egg removed from this set.  Data, locality and colector removed.  All changes as per Clemency Fisher, Apr 2014 {""clutchSize"":""2"", ""incubation"":""Not recorded"" }","Australia",NA,TRUE,FALSE
+"Eulabeornis_castaneoventris","volant reference","4527210467","ANSP",NA,"egg",NA,NA,"NA NA","Australia",NA,TRUE,FALSE
+"Fulica_ardesiaca","volant reference","1706142935","MIZPAN",NA,"egg",NA,NA,"NA NA",NA,NA,TRUE,FALSE
+"Fulica_ardesiaca","volant reference","1706143411","MIZPAN",NA,"egg",NA,NA,"NA NA","Peru",NA,TRUE,FALSE
+"Fulica_ardesiaca","volant reference","1706143483","MIZPAN",NA,"egg",NA,NA,"NA NA","Peru",NA,TRUE,FALSE

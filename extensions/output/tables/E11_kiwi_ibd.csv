@@ -1,0 +1,7 @@
+"dataset","subset","n_individuals","max_distance_km","mantel_r","mantel_p","n_permutations"
+"kiwi_australis","all individuals",37,332.247743305273,0.915253995527656,1e-04,9999
+"kiwi_australis","cluster 1",10,39.5601469603985,0.807288829636306,0.0015,9999
+"kiwi_australis","cluster 2",10,1.22012434878877,0.439207683162809,0.0025,9999
+"kiwi_australis","cluster 3",9,7.85232753702404,0.557579086493018,0.0113,9999
+"kiwi_australis","cluster 4",8,78.2508193674518,0.426240675962632,0.0086,9999
+"kiwi_mantelli","all individuals",31,475.673001248338,0.502786195590744,1e-04,9999

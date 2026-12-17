@@ -46,4 +46,12 @@ downloaded by script and have to be placed in `data/raw/` first:
 `R/01_download.R` fetches everything else and checks it against the
 published checksums.
 
+## Follow-up analyses
+
+[`extensions/`](extensions/README.md) holds follow-up analyses: OU and
+tip-variance models of the rate result, insularity, time since flight
+loss, the feasibility of a study of flightless rails, and population
+structure in public penguin and kiwi genomic data. Results are in
+[`extensions/REPORT.md`](extensions/REPORT.md).
+
 Code: MIT (`LICENSE`). Text and figures: CC BY 4.0.

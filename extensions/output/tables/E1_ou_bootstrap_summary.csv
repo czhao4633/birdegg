@@ -1,0 +1,11 @@
+"dataset","trait","generator_role","generator","n_rep","best_BM1","best_BMS","best_OU1","best_OUM","best_OUMV","best_OUMA","theta_diff_lo","theta_diff_hi","sig2_ratio_lo","sig2_ratio_hi","alpha_ratio_lo","alpha_ratio_hi","real_theta_diff","real_sig2_ratio","real_alpha_ratio"
+"montgomerie","elongation","OU1","OU1",100,0,0,0.72,0.14,0.08,0.06,0,0,1,1,1,1,0,1,1
+"montgomerie","elongation","best","OU1",100,0,0,0.79,0.08,0.06,0.07,0,0,1,1,1,1,0,1,1
+"montgomerie","pointedness","OU1","OU1",100,0,0,0.75,0.09,0.04,0.12,0,0,1,1,1,1,0,1,1
+"montgomerie","pointedness","best","OU1",100,0,0,0.68,0.16,0.06,0.1,0,0,1,1,1,1,0,1,1
+"montgomerie","polar_asym","OU1","OU1",100,0,0,0.71,0.1,0.1,0.09,0,0,1,1,1,1,0,1,1
+"montgomerie","polar_asym","best","OUMV",100,0,0,0.23,0.04,0.47,0.26,-0.734,0.0309,0.317,0.931,1,1,-0.266,0.459,1
+"stoddard","asymmetry","OU1","OU1",100,0,0,0.65,0.12,0.07,0.16,0,0,1,1,1,1,0,1,1
+"stoddard","asymmetry","best","OU1",100,0,0,0.75,0.14,0.07,0.04,0,0,1,1,1,1,0,1,1
+"stoddard","ellipticity","OU1","OU1",100,0,0,0.74,0.13,0.03,0.1,0,0,1,1,1,1,0,1,1
+"stoddard","ellipticity","best","OU1",100,0,0,0.73,0.14,0.04,0.09,0,0,1,1,1,1,0,1,1

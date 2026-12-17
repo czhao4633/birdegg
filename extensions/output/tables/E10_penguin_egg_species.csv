@@ -1,0 +1,7 @@
+"species","genomic_dataset","gbif_name","gbif_key","gbif_status","n_specimens","n_egg_records","n_possible","n_egg_with_locality_text","n_egg_with_coordinates","n_egg_with_images","n_egg_in_region","n_egg_in_genomic_region","n_genomic_regions_with_eggs"
+"Eudyptes moseleyi","rockhopper","Eudyptes moseleyi",4352338,"ACCEPTED",71,30,0,30,25,28,30,21,1
+"Eudyptes chrysocome","rockhopper","Eudyptes chrysocome",2481635,"ACCEPTED",738,144,1,142,82,12,124,62,3
+"Eudyptes filholi","rockhopper","Eudyptes filholi",4844854,"ACCEPTED",198,33,0,33,28,8,21,15,3
+"Pygoscelis papua","gentoo","Pygoscelis papua",2481666,"ACCEPTED",1049,209,2,166,96,82,158,128,4
+"Pygoscelis adeliae","adelie","Pygoscelis adeliae",2481663,"ACCEPTED",1394,222,7,198,31,46,180,0,0
+"Pygoscelis antarcticus","chinstrap","Pygoscelis antarcticus",2481664,"ACCEPTED",510,41,3,40,10,16,38,0,0

@@ -1,0 +1,73 @@
+"origin_id","locomotion","trait","stem_myr","crown_myr","obs_diff","scenario","scenario_label","pred_mean","pred_lo90","pred_hi90","obs_percentile","log_density"
+"Penguins","diving","elongation",63.11,25.92,-1.368,"S0","Unchanged OU",0,-2.243,2.243,0.1579,-1.732
+"Penguins","diving","elongation",63.11,25.92,-1.368,"S1","Released (BM)",0,-2.953,2.953,0.2225,-1.795
+"Penguins","diving","elongation",63.11,25.92,-1.368,"S2","Shift = HWI benchmark",-0.09152,-2.335,2.151,0.1746,-1.667
+"Penguins","diving","elongation",63.11,25.92,-1.368,"S3","Shift = 0.75 SD",-0.4031,-2.649,1.843,0.2398,-1.48
+"Penguins","diving","pointedness",63.11,25.92,0.1318,"S0","Unchanged OU",0,-2.162,2.162,0.5399,-1.197
+"Penguins","diving","pointedness",63.11,25.92,0.1318,"S1","Released (BM)",0,-2.874,2.874,0.5302,-1.477
+"Penguins","diving","pointedness",63.11,25.92,0.1318,"S2","Shift = HWI benchmark",-0.2087,-2.371,1.954,0.6022,-1.226
+"Penguins","diving","pointedness",63.11,25.92,0.1318,"S3","Shift = 0.75 SD",-0.4138,-2.579,1.751,0.6608,-1.28
+"Penguins","diving","polar_asym",63.11,25.92,0.5274,"S0","Unchanged OU",0,-2.536,2.536,0.6339,-1.41
+"Penguins","diving","polar_asym",63.11,25.92,0.5274,"S1","Released (BM)",0,-4.257,4.257,0.5814,-1.883
+"Penguins","diving","polar_asym",63.11,25.92,0.5274,"S2","Shift = HWI benchmark",-0.2938,-2.83,2.243,0.7028,-1.494
+"Penguins","diving","polar_asym",63.11,25.92,0.5274,"S3","Shift = 0.75 SD",-0.6192,-3.157,1.919,0.7713,-1.629
+"Ratites","terrestrial","elongation",78.07,54.56,1.295,"S0","Unchanged OU",0,-2.297,2.297,0.8231,-1.683
+"Ratites","terrestrial","elongation",78.07,54.56,1.295,"S1","Released (BM)",0,-3.331,3.331,0.7389,-1.829
+"Ratites","terrestrial","elongation",78.07,54.56,1.295,"S2","Shift = HWI benchmark",-0.1174,-2.415,2.18,0.844,-1.764
+"Ratites","terrestrial","elongation",78.07,54.56,1.295,"S3","Shift = 0.75 SD",-0.5168,-2.815,1.781,0.9027,-2.094
+"Ratites","terrestrial","pointedness",78.07,54.56,0.3898,"S0","Unchanged OU",0,-2.211,2.211,0.6141,-1.257
+"Ratites","terrestrial","pointedness",78.07,54.56,0.3898,"S1","Released (BM)",0,-3.244,3.244,0.5784,-1.617
+"Ratites","terrestrial","pointedness",78.07,54.56,0.3898,"S2","Shift = HWI benchmark",-0.2662,-2.477,1.945,0.6872,-1.334
+"Ratites","terrestrial","pointedness",78.07,54.56,0.3898,"S3","Shift = 0.75 SD",-0.5279,-2.739,1.684,0.7526,-1.448
+"Ratites","terrestrial","polar_asym",78.07,54.56,0.2154,"S0","Unchanged OU",0,-2.541,2.541,0.5554,-1.364
+"Ratites","terrestrial","polar_asym",78.07,54.56,0.2154,"S1","Released (BM)",0,-4.905,4.905,0.5288,-2.012
+"Ratites","terrestrial","polar_asym",78.07,54.56,0.2154,"S2","Shift = HWI benchmark",-0.3321,-2.873,2.209,0.6385,-1.417
+"Ratites","terrestrial","polar_asym",78.07,54.56,0.2154,"S3","Shift = 0.75 SD",-0.7,-3.241,1.841,0.7233,-1.529
+"Gallinula_mortierii","terrestrial","elongation",5.53,0,-0.2685,"S0","Unchanged OU",0,-1.001,1.001,0.3296,-0.5199
+"Gallinula_mortierii","terrestrial","elongation",5.53,0,-0.2685,"S1","Released (BM)",0,-1.022,1.022,0.3328,-0.5362
+"Gallinula_mortierii","terrestrial","elongation",5.53,0,-0.2685,"S2","Shift = HWI benchmark",-0.008082,-1.009,0.9933,0.3344,-0.5141
+"Gallinula_mortierii","terrestrial","elongation",5.53,0,-0.2685,"S3","Shift = 0.75 SD",-0.03559,-1.037,0.9663,0.3511,-0.4963
+"Gallinula_mortierii","terrestrial","pointedness",5.53,0,-0.9263,"S0","Unchanged OU",0,-0.9781,0.9781,0.05964,-1.612
+"Gallinula_mortierii","terrestrial","pointedness",5.53,0,-0.9263,"S1","Released (BM)",0,-0.999,0.999,0.0636,-1.584
+"Gallinula_mortierii","terrestrial","pointedness",5.53,0,-0.9263,"S2","Shift = HWI benchmark",-0.01867,-0.9969,0.9596,0.06349,-1.564
+"Gallinula_mortierii","terrestrial","pointedness",5.53,0,-0.9263,"S3","Shift = 0.75 SD",-0.03703,-1.016,0.9417,0.06752,-1.517
+"Gallinula_mortierii","terrestrial","polar_asym",5.53,0,-0.8239,"S0","Unchanged OU",0,-1.542,1.542,0.1897,-1.241
+"Gallinula_mortierii","terrestrial","polar_asym",5.53,0,-0.8239,"S1","Released (BM)",0,-1.616,1.616,0.2007,-1.253
+"Gallinula_mortierii","terrestrial","polar_asym",5.53,0,-0.8239,"S2","Shift = HWI benchmark",-0.03783,-1.58,1.504,0.2009,-1.206
+"Gallinula_mortierii","terrestrial","polar_asym",5.53,0,-0.8239,"S3","Shift = 0.75 SD",-0.07974,-1.623,1.464,0.2139,-1.17
+"Phalacrocorax_harrisi","diving","elongation",2.37,0,0.5971,"S0","Unchanged OU",0,-0.6737,0.6737,0.9276,-1.089
+"Phalacrocorax_harrisi","diving","elongation",2.37,0,0.5971,"S1","Released (BM)",0,-0.6796,0.6796,0.9258,-1.079
+"Phalacrocorax_harrisi","diving","elongation",2.37,0,0.5971,"S2","Shift = HWI benchmark",-0.003529,-0.6772,0.6702,0.9287,-1.102
+"Phalacrocorax_harrisi","diving","elongation",2.37,0,0.5971,"S3","Shift = 0.75 SD",-0.01554,-0.6894,0.6583,0.9326,-1.145
+"Phalacrocorax_harrisi","diving","pointedness",2.37,0,0.0427,"S0","Unchanged OU",0,-0.6588,0.6588,0.5425,-0.00963
+"Phalacrocorax_harrisi","diving","pointedness",2.37,0,0.0427,"S1","Released (BM)",0,-0.6648,0.6648,0.5421,-0.01859
+"Phalacrocorax_harrisi","diving","pointedness",2.37,0,0.0427,"S2","Shift = HWI benchmark",-0.008161,-0.667,0.6507,0.5505,-0.01208
+"Phalacrocorax_harrisi","diving","pointedness",2.37,0,0.0427,"S3","Shift = 0.75 SD",-0.01618,-0.6752,0.6428,0.5584,-0.01502
+"Phalacrocorax_harrisi","diving","polar_asym",2.37,0,-0.07962,"S0","Unchanged OU",0,-1.074,1.074,0.4515,-0.5
+"Phalacrocorax_harrisi","diving","polar_asym",2.37,0,-0.07962,"S1","Released (BM)",0,-1.096,1.096,0.4524,-0.5199
+"Phalacrocorax_harrisi","diving","polar_asym",2.37,0,-0.07962,"S2","Shift = HWI benchmark",-0.01692,-1.091,1.057,0.4617,-0.4973
+"Phalacrocorax_harrisi","diving","polar_asym",2.37,0,-0.07962,"S3","Shift = 0.75 SD",-0.03567,-1.11,1.039,0.4732,-0.4953
+"Rhynochetos_jubatus","terrestrial","elongation",35.81,0,0.1206,"S0","Unchanged OU",0,-2.012,2.012,0.5393,-1.125
+"Rhynochetos_jubatus","terrestrial","elongation",35.81,0,0.1206,"S1","Released (BM)",0,-2.281,2.281,0.5348,-1.245
+"Rhynochetos_jubatus","terrestrial","elongation",35.81,0,0.1206,"S2","Shift = HWI benchmark",-0.0442,-2.057,1.968,0.5536,-1.13
+"Rhynochetos_jubatus","terrestrial","elongation",35.81,0,0.1206,"S3","Shift = 0.75 SD",-0.1947,-2.214,1.825,0.6013,-1.157
+"Rhynochetos_jubatus","terrestrial","pointedness",35.81,0,0.8221,"S0","Unchanged OU",0,-1.949,1.949,0.7561,-1.329
+"Rhynochetos_jubatus","terrestrial","pointedness",35.81,0,0.8221,"S1","Released (BM)",0,-2.22,2.22,0.7297,-1.403
+"Rhynochetos_jubatus","terrestrial","pointedness",35.81,0,0.8221,"S2","Shift = HWI benchmark",-0.1015,-2.052,1.849,0.7819,-1.393
+"Rhynochetos_jubatus","terrestrial","pointedness",35.81,0,0.8221,"S3","Shift = 0.75 SD",-0.2012,-2.158,1.755,0.8052,-1.463
+"Rhynochetos_jubatus","terrestrial","polar_asym",35.81,0,0.2472,"S0","Unchanged OU",0,-2.477,2.477,0.5652,-1.342
+"Rhynochetos_jubatus","terrestrial","polar_asym",35.81,0,0.2472,"S1","Released (BM)",0,-3.236,3.236,0.5511,-1.583
+"Rhynochetos_jubatus","terrestrial","polar_asym",35.81,0,0.2472,"S2","Shift = HWI benchmark",-0.1702,-2.65,2.31,0.6091,-1.368
+"Rhynochetos_jubatus","terrestrial","polar_asym",35.81,0,0.2472,"S3","Shift = 0.75 SD",-0.3589,-2.85,2.133,0.6555,-1.414
+"Strigops_habroptila","terrestrial","elongation",56.44,0,0.3638,"S0","Unchanged OU",0,-2.207,2.207,0.6069,-1.25
+"Strigops_habroptila","terrestrial","elongation",56.44,0,0.3638,"S1","Released (BM)",0,-2.67,2.67,0.5897,-1.418
+"Strigops_habroptila","terrestrial","elongation",56.44,0,0.3638,"S2","Shift = HWI benchmark",-0.06263,-2.27,2.145,0.6247,-1.264
+"Strigops_habroptila","terrestrial","elongation",56.44,0,0.3638,"S3","Shift = 0.75 SD",-0.2758,-2.494,1.943,0.6824,-1.331
+"Strigops_habroptila","terrestrial","pointedness",56.44,0,0.7523,"S0","Unchanged OU",0,-2.129,2.129,0.7194,-1.346
+"Strigops_habroptila","terrestrial","pointedness",56.44,0,0.7523,"S1","Released (BM)",0,-2.594,2.594,0.6852,-1.482
+"Strigops_habroptila","terrestrial","pointedness",56.44,0,0.7523,"S2","Shift = HWI benchmark",-0.1432,-2.276,1.989,0.7551,-1.417
+"Strigops_habroptila","terrestrial","pointedness",56.44,0,0.7523,"S3","Shift = 0.75 SD",-0.284,-2.426,1.858,0.787,-1.5
+"Strigops_habroptila","terrestrial","polar_asym",56.44,0,-0.03731,"S0","Unchanged OU",0,-2.531,2.531,0.4903,-1.35
+"Strigops_habroptila","terrestrial","polar_asym",56.44,0,-0.03731,"S1","Released (BM)",0,-3.708,3.708,0.4931,-1.693
+"Strigops_habroptila","terrestrial","polar_asym",56.44,0,-0.03731,"S2","Shift = HWI benchmark",-0.2181,-2.753,2.317,0.5467,-1.358
+"Strigops_habroptila","terrestrial","polar_asym",56.44,0,-0.03731,"S3","Shift = 0.75 SD",-0.4597,-3.009,2.091,0.6074,-1.395

@@ -1,0 +1,11 @@
+Source: Dryad doi:10.5061/dryad.bs30388
+Study: Clucas et al. (2018) Southern Ocean penguins, RAD-seq; Molecular Ecology, doi:10.1111/mec.14896
+Licence: CC0 1.0 (Dryad metadata)
+Downloaded 2026-12-16 by the repository owner through the Dryad web site (login required);
+checked against the size and checksum listed by the Dryad API (/api/v2/versions/<id>/files).
+
+file	bytes	digest_type	digest	check
+Adelie.vcf	8134240	md5	8ab79f3bb3f5592374f9c6651f18426d	OK
+Chinstrap.vcf	12940700	md5	0fd79c6dfcf93d7ffc5c22272ba1c994	OK
+Gentoos_all-SNPs.vcf	16559435	md5	d891f0ebe3513f77b55ad5db5ec37771	OK
+Gentoos_neutral-SNPs.vcf	15656052	md5	a060b74f9ef809f6d98ef5402663b93e	OK (downloaded 2026-12-16, after the other files)

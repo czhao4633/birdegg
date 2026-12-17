@@ -1,0 +1,84 @@
+"sample","sample_accession","species","locality","lat","lon","lat_lon","isolate","missing_fraction"
+"SRR4010512","SAMN05520616","A. haastii","Kahurangi, Buller dist",-40.78,172.23,"40.78 S 172.23 E","not applicable",0.104458
+"SRR4010515","SAMN05520627","A. owenii","Kapiti Island",NA,NA,"not collected","not applicable",0.148513
+"SRR4010518","SAMN05520630","A. mantelli","Glenbervie",-35.62,174.35,"35.62 S 174.35 E","not applicable",0.00999167
+"SRR4010519","SAMN05520631","A. mantelli","Trounson",-35.725,173.64,"35.725 S 173.64 E","not applicable",0.0082507
+"SRR4010533","SAMN05520644","A. mantelli","near Minginui, Whirinaki Forest",-38.665,176.755,"38.665 S 176.755 E","not applicable",0.0189236
+"SRR4010535","SAMN05520619","A. haastii","Ohikanui River, Paparoa Range",-42,171.63,"42 S 171.63 E","not applicable",0.0672924
+"SRR4010545","SAMN05520655","A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15,"39.43 S 175.15 E","not applicable",0.00908334
+"SRR4010547","SAMN05520656","A. mantelli","Stratford, New Plymouth",-39.33,174.55,"39.33 S 174.55 E","not applicable",0.00529861
+"SRR4010557","SAMN05520621","A. haastii","Hurunui",-42.71,171.97,"42.71 S 171.97 E","not applicable",0.0800091
+"SRR4010576","SAMN05520683","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.0102945
+"SRR4010577","SAMN05520684","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.0239952
+"SRR4010580","SAMN05520686","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.11059
+"SRR4010583","SAMN05520689","A. australis","Lake Thomson, Fiordland",-45.03,167.54,"45.03 S 167.54 E","not applicable",0.0121111
+"SRR4010586","SAMN05520692","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.145485
+"SRR4010589","SAMN05520695","A. australis","Cormorant River, Resolution Is, Fiordland",-45.68,166.64,"45.68 S 166.64 E","not applicable",0.0425403
+"SRR4010590","SAMN05520624","A. haastii","Hurunui",-42.706,171.937,"42.706 S 171.937 E","not applicable",0.0854591
+"SRR4010594","SAMN05520699","A. australis","Resolution Is, Fiordland",-45.68,166.64,"45.68 S 166.64 E","not applicable",0.0110514
+"SRR4010595","SAMN05520700","A. australis","Burt Flat, Supper Cove, Fiordland",-45.7,167.01,"45.7 S 167.01 E","not applicable",0.0177125
+"SRR4010597","SAMN05520702","A. australis","Mason Bay, Stewart Is/Rakiura",-46.927,167.803,"46.927 S 167.803 E","not applicable",0.0138521
+"SRR4010604","SAMN05520708","A. australis","Mason Bay, Stewart Is",-46.926,167.797,"46.926 S 167.797 E","not applicable",0.0137764
+"SRR4010517","SAMN05520629","A. mantelli","Waitangi Forest",-35.255,174.025,"35.255 S 174.025 E","not applicable",0.0406479
+"SRR4010522","SAMN05520634","A. mantelli","Purua",-35.635,174.135,"35.635 S 174.135 E","not applicable",0.0129438
+"SRR4010524","SAMN05520618","A. haastii","Ohikanui River, Paparoa Range",-42,171.63,"42 S 171.63 E","not applicable",0.0675195
+"SRR4010526","SAMN05520637","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0180153
+"SRR4010530","SAMN05520641","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0178639
+"SRR4010532","SAMN05520643","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.115131
+"SRR4010549","SAMN05520658","A. mantelli","Tongariro Forest, Tongariro National Park",-39.05,175.48,"39.05 S 175.48 E","not applicable",0.0124139
+"SRR4010569","SAMN05520676","A. australis","Thirsty Ridge Camp, Haast",-44.07,168.78,"44.07 S 168.78 E","not applicable",0.0202104
+"SRR4010571","SAMN05520678","A. australis","Waiatoto, Haast",-44.03,168.84,"44.03 S 168.84 E","not applicable",0.163727
+"SRR4010572","SAMN05520679","A. australis","L Greaney, Haast",-44.09,168.79,"44.09 S 168.79 E","not applicable",0.106578
+"SRR4010585","SAMN05520691","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.0128681
+"SRR4010591","SAMN05520696","A. australis","Cavendish River, Fiordland",-46.16,166.91,"46.16 S 166.91 E","not applicable",0.0145333
+"SRR4010593","SAMN05520698","A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07,"45.68 S 167.07 E","not applicable",0.00832639
+"SRR4010601","SAMN05520625","A. haastii","Hurunui",NA,NA,"not collected","not applicable",0.0608584
+"SRR4010602","SAMN05520706","A. australis","Mason Bay, Stewart Is",-46.927,167.796,"46.927 S 167.796 E","not applicable",0.0948452
+"SRR4010603","SAMN05520707","A. australis","Mason Bay, Stewart Is",-46.924,167.798,"46.924 S 167.798 E","not applicable",0.00923473
+"SRR4010605","SAMN05520709","A. australis","Mason Bay, Stewart Is",-46.928,167.799,"46.928 S 167.799 E","not applicable",NA
+"SRR4010607","SAMN05520711","A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808,"46.925 S 167.808 E","not applicable",0.0710014
+"SRR4010516","SAMN05520628","A. owenii","Kapiti Island",-40.85,174.93,"40.85 S 174.93 E","not applicable",0.113542
+"SRR4010529","SAMN05520640","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0177125
+"SRR4010534","SAMN05520645","A. mantelli","near Whirinaki River, Whirinaki Forest,Okahu Valley",-38.68,176.815,"38.68 S 176.815 E","not applicable",0.00628264
+"SRR4010537","SAMN05520647","A. mantelli","Te Rata Bay, Lake Waikaremoana, Urewera National Park",-38.763,177.017,"38.763 S 177.017 E","not applicable",0.00105972
+"SRR4010538","SAMN05520648","A. mantelli","Waikopiro Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.755,177.066,"38.755 S 177.066 E","not applicable",0.00620695
+"SRR4010539","SAMN05520649","A. mantelli","Tapuaenui Stream, Puketukutuku Peninsula, Lake Waikaremoana, Urewera National Park",-38.735,177.05,"38.735 S 177.05 E","not applicable",0.00499584
+"SRR4010541","SAMN05520651","A. mantelli","Urewera Nat Park",-38.73,177.15,"38.73 S 177.15 E","not applicable",0.00741806
+"SRR4010548","SAMN05520657","A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15,"39.43 S 175.15 E","not applicable",0.00597987
+"SRR4010568","SAMN05520622","A. haastii","Hurunui",-42.7,171.968,"42.7 S 171.968 E","not applicable",0.071607
+"SRR4010573","SAMN05520680","A. australis","Branch Creek, South Slip, Haast",-44.033,168.813,"44.033 S 168.813 E","not applicable",0.0105215
+"SRR4010584","SAMN05520690","A. australis","Clinton Valley, Milford Track, Fiordland",-44.87,167.84,"44.87 S 167.84 E","not applicable",0.00779653
+"SRR4010599","SAMN05520704","A. australis","Mason Bay, Stewart Is",-46.924,167.803,"46.924 S 167.803 E","not applicable",0.0147604
+"SRR4010513","SAMN05520617","A. haastii","Ohikanui River, Paparoa Range",-42,171.63,"42 S 171.63 E","not applicable",0.0974188
+"SRR4010514","SAMN05520626","A. owenii","Kapiti Island",-40.85,174.93,"40.85 S 174.93 E","not applicable",0.0791007
+"SRR4010520","SAMN05520632","A. mantelli","Waitangi Forest",-35.255,174.025,"35.255 S 174.025 E","not applicable",0.00726667
+"SRR4010521","SAMN05520633","A. mantelli","Waipoua",-35.62,173.55,"35.62 S 173.55 E","not applicable",0.0399667
+"SRR4010523","SAMN05520635","A. mantelli","Purua",-35.635,174.135,"35.635 S 174.135 E","not applicable",0.0130951
+"SRR4010525","SAMN05520636","A. mantelli","Trounson",-35.725,173.64,"35.725 S 173.64 E","not applicable",0.00484445
+"SRR4010528","SAMN05520639","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0643403
+"SRR4010540","SAMN05520650","A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165,"38.36 S 177.165 E","not applicable",0.0096889
+"SRR4010543","SAMN05520653","A. mantelli","Aotuhia, Okara Forest",-39.25,174.76,"39.25 S 174.76 E","not applicable",0.00590417
+"SRR4010544","SAMN05520654","A. mantelli","Aotuhia, Okara Forest",-39.25,174.76,"39.25 S 174.76 E","not applicable",0.00885626
+"SRR4010546","SAMN05520620","A. haastii","along Heaphy track, Saxon",-40.885,172.305,"40.885 S 172.305 E","not applicable",0.0580577
+"SRR4010570","SAMN05520677","A. australis","Waiatoto, Haast",-44.03,168.84,"44.03 S 168.84 E","not applicable",0.0556355
+"SRR4010578","SAMN05520685","A. australis","Lake Thomson, Fiordland",-45.03,167.54,"45.03 S 167.54 E","not applicable",0.0494285
+"SRR4010579","SAMN05520623","A. haastii","Hurunui",-42.71,171.96,"42.71 S 171.96 E","not applicable",0.0750889
+"SRR4010582","SAMN05520688","A. australis","Lake Thomson, Fiordland",-45.03,167.54,"45.03 S 167.54 E","not applicable",0.0603285
+"SRR4010587","SAMN05520693","A. australis","Deep Cove, Fiordland",-45.48,167.17,"45.48 S 167.17 E","not applicable",0.0129438
+"SRR4010598","SAMN05520703","A. australis","Mason Bay, Stewart Is/Rakiura",-46.922,167.805,"46.922 S 167.805 E","not applicable",0.0119597
+"SRR4010527","SAMN05520638","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0880327
+"SRR4010531","SAMN05520642","A. mantelli","Kuaotunu, Coromandel Peninsula",-36.75,175.75,"36.75 S 175.75 E","not applicable",0.0374688
+"SRR4010536","SAMN05520646","A. mantelli","Otamatuna, Northern Ureweras, Urewera National Park",-38.36,177.165,"38.36 S 177.165 E","not applicable",0.020059
+"SRR4010542","SAMN05520652","A. mantelli","Aotuhia, Okara Forest",-39.25,174.76,"39.25 S 174.76 E","not applicable",0.0102945
+"SRR4010550","SAMN05520659","A. mantelli","Waimarino Forest, near Whanganui National Park",-39.43,175.15,"39.43 S 175.15 E","not applicable",0.00938612
+"SRR4010566","SAMN05520674","A. australis","Haast",-44.089,168.786,"44.089 S 168.786 E","not applicable",0.0137007
+"SRR4010567","SAMN05520675","A. australis","Thirsty Ridge Mid, Haast",-44.065,168.77,"44.065 S 168.77 E","not applicable",0.018091
+"SRR4010574","SAMN05520681","A. australis","Branch Creek, North Slip, Haast",-44.031,168.813,"44.031 S 168.813 E","not applicable",0.0138521
+"SRR4010575","SAMN05520682","A. australis","Waiatoto River, Haast",-44.03,168.82,"44.03 S 168.82 E","not applicable",0.138597
+"SRR4010581","SAMN05520687","A. australis","Te Anau Is, ex Murchison Mountains, Fiordland",-45.19,167.62,"45.19 S 167.62 E","not applicable",0.13239
+"SRR4010588","SAMN05520694","A. australis","Deep Cove, Fiordland",-45.48,167.17,"45.48 S 167.17 E","not applicable",NA
+"SRR4010592","SAMN05520697","A. australis","Loch Maree, Dusky Track, Fiordland",-45.68,167.07,"45.68 S 167.07 E","not applicable",0.01635
+"SRR4010596","SAMN05520701","A. australis","Bridge, Supper Cove, Fiordland",-45.69,166.97,"45.69 S 166.97 E","not applicable",0.0201347
+"SRR4010600","SAMN05520705","A. australis","Stewart Is/Rakiura",-46.926,167.792,"46.926 S 167.792 E","not applicable",0.118235
+"SRR4010606","SAMN05520710","A. australis","Mason Bay, Stewart Is/Rakiura",-46.924,167.798,"46.924 S 167.798 E","not applicable",0.0472334
+"SRR4010608","SAMN05520712","A. australis","Mason Bay, Stewart Is/Rakiura",-46.925,167.808,"46.925 S 167.808 E","not applicable",0.0232382
