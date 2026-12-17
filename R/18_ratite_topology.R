@@ -156,7 +156,7 @@ pairs <- bind_rows(pair_rows)
 # Test set (Montgomerie, terrestrial): the three ratite contrasts from the
 # alternative tree, plus the non-ratite terrestrial pairs exactly as used in
 # R/08 (same partners, including the literature partner of the Tasmanian
-# nativehen; the Inaccessible Island rail stays excluded, D2.x).
+# nativehen; the Inaccessible Island rail stays excluded, as in R/05).
 orig <- read.csv(file.path(PATHS$tables, "paired_differences.csv")) |>
   filter(locomotion == "terrestrial", origin_id != "Ratites") |>
   transmute(dataset = "montgomerie", trait, locomotion, origin = origin_id,

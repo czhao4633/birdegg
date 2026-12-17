@@ -1,7 +1,8 @@
 # 02_clean.R
-# Read the egg-shape (Stoddard et al. 2017), flight-ability (Sayol et al. 2020)
-# and AVONET data, harmonise all species names to BirdTree (Jetz et al. 2012)
-# taxonomy, and report match rates.
+# Read the two egg-shape datasets (Stoddard et al. 2017; Montgomerie et al.),
+# the flight-ability data (Sayol et al. 2020) and AVONET, harmonise all
+# species names to BirdTree (Jetz et al. 2012) taxonomy, and report match
+# rates.
 #
 # Name-matching cascade (first hit wins):
 #   1. exact match to a BirdTree tip label

@@ -127,8 +127,8 @@ pair_pct <- diffs |>
     # proportion of matched volant contrasts with |diff| >= |observed|
     mean(v >= abs(diff_std))
   },
-  # 95th percentile of |difference| among matched volant contrasts: the null
-  # is symmetric, so +/- this value is its central 90 % range (used in Fig. 3)
+  # 90th percentile of |difference| among matched volant contrasts: the null
+  # is symmetric, so +/- this value bounds its central 90 % (used in Fig. 3)
   null_abs_q90 = {
     p <- which(cand_age >= divergence_myr / 2 & cand_age <= divergence_myr * 2)
     unname(quantile(abs(sapply(p, function(k) null_contrast(k, trait))), 0.90))

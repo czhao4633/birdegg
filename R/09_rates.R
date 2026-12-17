@@ -12,9 +12,12 @@
 # Traits are standardised (mean 0, SD 1) before fitting; rates are therefore
 # in SD^2 per Myr, and only rate *ratios* are interpreted.
 #
-# Caveat: the flightless regime is dominated by the
-# two species-rich, old clades (penguins, ratites); single-species origins
-# contribute half a stem branch plus a tip branch each.
+# Caveat: the flightless regime is dominated by the two species-rich, old
+# clades (penguins, ratites); single-species origins contribute half a stem
+# branch plus a tip branch each. No standard errors are supplied to
+# brownie.lite (the data give none), so variance that is not
+# phylogenetically structured is absorbed by the rates; R/15 simulates a
+# null that includes such variance.
 
 # OpenBLAS reads its thread count only at start-up. Parallel workers with
 # multithreaded BLAS oversubscribe the CPU, and
@@ -117,7 +120,7 @@ stopifnot(n_distinct(post_res$tree) == length(post))
 saveRDS(post_res, file.path(PATHS$processed, "rates_posterior.rds"))
 
 q <- function(x, p) unname(quantile(x, p, na.rm = TRUE))
-# Only fits whose optimiser converged are summarised (2-8 % per model failed).
+# Only fits whose optimiser converged are summarised (count in n_converged).
 post_summary <- post_res |>
   group_by(dataset, trait, regimes) |>
   mutate(n_converged = sum(converged)) |>

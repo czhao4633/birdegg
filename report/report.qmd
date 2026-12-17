@@ -1,6 +1,6 @@
 ---
 title: "Do bird eggs revert in shape after the loss of flight?"
-subtitle: "A phylogenetic comparative test with two independent egg-shape datasets"
+subtitle: "A phylogenetic comparative test with two egg-shape datasets"
 author: "czhao"
 date: last-modified
 date-format: "D MMMM YYYY"
@@ -51,7 +51,6 @@ m1_terr <- pg |> filter(dataset == "montgomerie", model == "M1_status",
   mutate(lo = (estimate - 1.96 * se) / trait_sd_volant,
          hi = (estimate + 1.96 * se) / trait_sd_volant)
 hwi <- pg |> filter(term == "hwi")
-hwi_post <- pgp |> filter(term == "hwi")
 post_m_status <- pgp |> filter(dataset == "montgomerie", model == "M1_status",
                                term %in% status_terms)
 sd_diag <- tab("stoddard_diagnostics")
@@ -60,6 +59,11 @@ st_ell <- pg |> filter(dataset == "stoddard", trait == "ellipticity",
                        model == "M1_status", term == "flight_statusterrestrial")
 
 pd <- tab("paired_differences")
+npp <- tab("paired_null_percentiles")
+# The sister-pair sentence names the differences outside the central 90% of their null
+out90 <- npp |> filter(abs(diff_std) > null_abs_q90)
+stopifnot(setequal(paste(out90$origin_id, out90$trait),
+                   c("Penguins elongation", "Ratites elongation", "Gallinula_mortierii pointedness")))
 pdv <- function(o, t) pd$diff_std[pd$origin_id == o & pd$trait == t]
 tests <- tab("paired_tests") |> filter(locomotion == "terrestrial")
 rand  <- tab("paired_phylo_randomisation") |> filter(locomotion == "terrestrial")
@@ -111,6 +115,10 @@ sr <- tab("shared_rates")
 srv <- function(tr, set = "shared") sr$ratio_flightless[sr$trait == tr & sr$species_set == set & sr$regimes == "R2"]
 n_shared <- sr$n_species[sr$species_set == "shared"][1]
 srn <- tab("shared_rates_null")
+# "within the λ null": every shared-species ratio lies inside its null 95% range
+stopifnot(all(srn$obs_ratio > srn$null_lo95 & srn$obs_ratio < srn$null_hi95))
+cal <- tab("shared_calibration")
+cal_pt <- cal[cal$montgomerie_metric == "pointedness", ]
 srl <- tab("shared_rates_loo") |> filter(dropped_status == "terrestrial", dropped_n > 1)
 ```
 
@@ -137,7 +145,7 @@ Body mass and HWI came from AVONET [@tobias2022]. Flight status came from Sayol 
 - The kagu (*Rhynochetos jubatus*), listed as a weak flyer, was treated as terrestrial flightless.
 - The Tasmanian nativehen (*Gallinula mortierii*), a surface swimmer, was treated as terrestrial.
 
-On the 491 species shared by both datasets, a linear calibration between their metrics explained only 73–76% of the variance. Its residuals were also biased for flightless species (13 of 16 negative for pointedness), so converting one metric into the other would have biased exactly the contrast of interest. Names were matched to the BirdTree taxonomy (99% exact).
+On the `r cal$n[1]` species shared by both datasets, an ordinary least-squares calibration of each Montgomerie metric on its Stoddard counterpart (elongation on ellipticity, pointedness on asymmetry) explained only `r round(100 * min(cal$r_squared))`–`r round(100 * max(cal$r_squared))`% of the variance. Its residuals were also biased for flightless species (`r cal_pt$n_flightless_resid_negative` of `r cal_pt$n_flightless` negative for pointedness), so converting one metric into the other would have biased exactly the contrast of interest. Names were matched to the BirdTree taxonomy (99% exact).
 
 **Phylogeny and origins.** I used 1,000 trees from the BirdTree Hackett Stage 2 posterior [@jetz2012; @hackett2008]. From these I took a maximum clade credibility (MCC) tree [@schliep2011] and a random sample of 100 trees. An independent loss of flight ("origin") was defined as a maximal clade containing only flightless species.
 
@@ -157,13 +165,13 @@ The terrestrial origins in the Montgomerie dataset are the ratites, kakapo, kagu
 
 Effects are reported in standard-deviation (SD) units of the trait among volant species. The status and HWI models were refitted on all 100 posterior trees.
 
-**Robustness and equivalence.** Egg size may itself change after flight loss, so adjusting for it could absorb a real effect; I therefore refitted the status model with body mass only and with no covariates, on all trees. To ask how large a reversion the data can rule out, I used a one-sided equivalence test: the smallest reversion Δ for which "effect ≤ −Δ" is rejected at α = 0.05. As a benchmark set by the flight hypothesis itself, I multiplied the HWI slope among volant species by the observed drop in HWI from each terrestrial species' volant sister group (mean `r f2(eq$mean_hwi_drop[1])` units). Further checks on the MCC tree: leaving out each origin in turn; treating the kagu as volant or removing the Tasmanian nativehen; spline terms for mass and egg size; restricting flightless species to the volant mass range; an Ornstein–Uhlenbeck model with separate optima for flightless lineages [@clavel2015]; and an alternative tree in which the ostrich is sister to all other palaeognaths and tinamous sit among the ratites, so that ratites represent three losses of flight [@harshman2008].
+**Robustness and equivalence.** Egg size may itself change after flight loss, so adjusting for it could absorb a real effect; I therefore refitted the status model with body mass only and with no covariates, on all trees. To ask how large a reversion the data can rule out, I used a one-sided equivalence test: the smallest reversion Δ for which "effect ≤ −Δ" is rejected at α = 0.05. As a benchmark set by the flight hypothesis itself, I multiplied the HWI slope among volant species by the observed drop in HWI from each terrestrial species' volant sister group (mean `r f2(eq$mean_hwi_drop[1])` units). Further checks on the MCC tree: leaving out each origin in turn; treating the kagu as volant or removing the Tasmanian nativehen; spline terms for mass and egg size; restricting flightless species to the volant mass range; an Ornstein–Uhlenbeck model with separate optima for flightless lineages [@clavel2015]; and an alternative tree in which the ostrich is sister to all other palaeognaths and tinamous sit among the ratites, so that ratites represent three losses of flight if the tinamous did not regain it [@harshman2008].
 
 **Sister pairs (H1, H2, H4).** Each origin was paired with its closest volant relatives that had egg data (the other descendants of the origin's parent node, averaged if there were several). The divergence time of the pair, the age of that parent node, is an upper bound on the time since flight was lost. The Galápagos cormorant and the Tasmanian nativehen are placed in BirdTree by taxonomy alone (no genetic data), and their sister groups changed across trees. For these two, partners and divergence times came from Saitta et al. [-@saitta2025] (the double-crested cormorant, 2.4 Myr; the black-tailed nativehen, 5.5 Myr). The Inaccessible Island rail had no usable partner and was excluded. This left 6 pairs in the Montgomerie dataset (4 terrestrial, 2 diving); the Stoddard dataset yielded too few valid pairs.
 
 Terrestrial pairs were tested with a one-sample t-test, an exact Wilcoxon test and an exact sign-flip test. With 4 pairs, the smallest attainable one-sided *p* is 1/16 = 0.0625. A sister pair is expected to differ somewhat even without any flight loss, so I also compared each observed difference with the differences between all-volant sister clades of similar age on the MCC tree. "Similar age" meant within a factor of 2 of the pair's age (887 candidate contrasts; 10,000 random draws). For H4, the standardised difference was regressed on divergence time.
 
-**Evolutionary rates (H3).** A model in which flightless lineages have their own Brownian-motion rate (*σ²*) was compared by likelihood-ratio test with a single-rate model [@omeara2006; @revell2012]. It was fitted with one shared rate for all flightless lineages (R2) and with separate rates for terrestrial and diving lineages (R3). Flightless regimes started at the midpoint of each origin's stem branch, because the exact timing of flight loss along that branch is unknown. I summarise rate ratios over the 100 posterior trees, using only fits that converged (92–98 per model). Multi-rate models fitted to few, short regimes can produce extreme ratios by chance, so I also simulated 100 traits per trait under a single rate on the MCC tree (Brownian motion, and Pagel's λ fitted to the observed trait), refitted R2 and R3 to each, and asked how often the null ratio was as extreme as the observed one.
+**Evolutionary rates (H3).** A model in which flightless lineages have their own Brownian-motion rate (*σ²*) was compared by likelihood-ratio test with a single-rate model [@omeara2006; @revell2012]. It was fitted with one shared rate for all flightless lineages (R2) and with separate rates for terrestrial and diving lineages (R3). Flightless regimes started at the midpoint of each origin's stem branch, because the exact timing of flight loss along that branch is unknown. I summarise rate ratios over the 100 posterior trees, using only fits that converged (`r min(rt$n_converged)`–`r max(rt$n_converged)` of 100 per model). Multi-rate models fitted to few, short regimes can produce extreme ratios by chance, so I also simulated 100 traits per trait under a single rate on the MCC tree (Brownian motion, and Pagel's λ fitted to the observed trait), refitted R2 and R3 to each, and asked how often the null ratio was as extreme as the observed one.
 
 Analyses used R [@rcore2026] with ape [@paradis2019], phylolm, phytools and ggtree [@yu2017]; the random seed is fixed at 1213.
 
@@ -187,7 +195,7 @@ I therefore do not treat it as evidence for reversion.
 
 **How large a reversion can be excluded?** Dropping the covariates revealed no hidden reversion: no terrestrial term reached *p* < 0.05 on any tree (smallest *p* on the MCC tree `r f2(min(rb_cov$p))`), and without covariates the elongation effect became positive (`r sprintf("%+.2f", rbv("montgomerie", "elongation", "M0_status_only", "flight_statusterrestrial", "std_estimate"))` SD). Here, too, `r mdv("Ratites heavier than heaviest volant species")` of `r mdv("Ratites in dataset")` ratites are heavier than any volant species, but removing them left the terrestrial effects near zero (*p* ≥ `r f2(min(rb_nr$p))`). Equivalence tests excluded reversions larger than `r rng(eq_m1$delta_min_sd)` SD (up to `r f2(max(eq$post_delta_min_max))` SD across trees and covariate sets). The HWI benchmark, however, predicts a reversion of only `r rng(eq$benchmark_sd)` SD, and no model excluded it (*p* = `r rng(eq$p_vs_benchmark)`). One further term was significant: in the Stoddard mass-only model, penguin eggs were less elliptical than expected (`r f2(rb_sd$std_estimate)` SD, *p* `r fp(rb_sd$p)`). It vanishes with no covariates or with egg size added (both *p* = `r f2(rbv("stoddard", "ellipticity", "M0_status_only", "flight_statusdiving", "p"))`), so I treat it as model-dependent.
 
-**Further sensitivity checks.** No single origin or judgement call drives the Montgomerie result. Across the leave-one-out, classification and body-mass variants, terrestrial effects ranged from `r sprintf("%+.2f", min(sens_m$std_estimate))` to `r sprintf("%+.2f", max(sens_m$std_estimate))` SD (all *p* ≥ `r f2(min(sens_m$p))`). Treating the ratites as three origins left the PGLS unchanged (*p* ≥ `r f2(min(rt_pg$p))`) and gave 6 terrestrial pairs with sign-flip *p* = `r paste(f2(rt_test$signflip_p_one_sided), collapse = ", ")`. Ostrich eggs are rounder than tinamou eggs (EL `r sprintf("%+.2f", rtd("Struthio", "elongation"))` SD), but Australasian ratite eggs are much more elongated (`r sprintf("%+.2f", rtd("Dromaius", "elongation"))` SD). A separate OU optimum for flightless lineages was not preferred over a single optimum (likelihood-ratio *p* ≥ `r f2(min(ou_m$lrt_p_OUM2_vs_OU1, ou_m$lrt_p_OUM3_vs_OU1))`).
+**Further sensitivity checks.** No single origin or judgement call drives the Montgomerie result. Across the leave-one-out, classification and body-mass variants, terrestrial effects ranged from `r sprintf("%+.2f", min(sens_m$std_estimate))` to `r sprintf("%+.2f", max(sens_m$std_estimate))` SD (all *p* ≥ `r f2(min(sens_m$p))`). Treating the ratites as three origins left the PGLS unchanged (*p* ≥ `r f2(min(rt_pg$p))`) and gave 6 terrestrial pairs with sign-flip *p* = `r paste(f2(rt_test$signflip_p_one_sided), collapse = ", ")`, although the three ratite pairs share the tinamous as their volant partner and are not independent. Ostrich eggs are rounder than tinamou eggs (EL `r sprintf("%+.2f", rtd("Struthio", "elongation"))` SD), but Australasian ratite eggs are much more elongated (`r sprintf("%+.2f", rtd("Dromaius", "elongation"))` SD). A separate OU optimum for flightless lineages was not preferred over a single optimum (likelihood-ratio *p* ≥ `r f2(min(ou_m$lrt_p_OUM2_vs_OU1, ou_m$lrt_p_OUM3_vs_OU1))`).
 
 ```{r}
 #| label: fig-tree
@@ -196,7 +204,7 @@ I therefore do not treat it as evidence for reversion.
 knitr::include_graphics(here::here("output", "figures", "fig2_tree_heatmap.png"))
 ```
 
-**Sister pairs contradict reversion (H1).** Of the 4 terrestrial pairs, only the Tasmanian nativehen differed in the predicted direction for all three traits (@fig-pairs). The oldest pair showed the opposite pattern: ratites lay more elongated eggs than tinamous (`r sprintf("%+.2f", pdv("Ratites", "elongation"))` SD), and the kakapo and kagu have more pointed eggs than their sister groups (`r sprintf("%+.2f", pdv("Strigops_habroptila", "pointedness"))` and `r sprintf("%+.2f", pdv("Rhynochetos_jubatus", "pointedness"))` SD). The mean terrestrial difference was positive for EL and PT. Exact sign-flip *p* values were `r paste(f2(tests$signflip_p_one_sided), collapse = ", ")` (EL, PT, PA). Every observed difference lay within, or at the edge of, the range of differences between all-volant sister clades of similar age (@fig-pairs b). The randomisation tests gave *p* = `r paste(f2(rand$p_one_sided_less), collapse = ", ")`.
+**Sister pairs contradict reversion (H1).** Of the 4 terrestrial pairs, only the Tasmanian nativehen differed in the predicted direction for all three traits (@fig-pairs). The oldest pair showed the opposite pattern: ratites lay more elongated eggs than tinamous (`r sprintf("%+.2f", pdv("Ratites", "elongation"))` SD), and the kakapo and kagu have more pointed eggs than their sister groups (`r sprintf("%+.2f", pdv("Strigops_habroptila", "pointedness"))` and `r sprintf("%+.2f", pdv("Rhynochetos_jubatus", "pointedness"))` SD). The mean terrestrial difference was positive for EL and PT. Exact sign-flip *p* values were `r paste(f2(tests$signflip_p_one_sided), collapse = ", ")` (EL, PT, PA). Every observed difference lay within, or just outside, the central 90% of differences between all-volant sister clades of similar age (@fig-pairs b). The three just outside, ratite and penguin elongation and nativehen pointedness, were matched or exceeded by `r pct(min(out90$null_percentile))`–`r pct(max(out90$null_percentile))` of the age-matched contrasts; only the last is in the direction predicted by reversion. The randomisation tests gave *p* = `r paste(f2(rand$p_one_sided_less), collapse = ", ")`.
 
 ```{r}
 #| label: fig-pairs
@@ -226,7 +234,7 @@ Three non-exclusive explanations fit the data.
 
 1. **Anatomical constraint.** Elongation follows the size of the egg relative to the female's body, pelvis and oviduct [@montgomerie2021; @shatkovska2018]. Flight loss changes none of this directly.
 2. **Incubation-related selection.** Asymmetry tracks clutch size and the incubation site [@birkhead2019; @montgomerie2021]. These do not change systematically with flight loss.
-3. **Stabilising selection and developmental constraint.** Polar asymmetry evolved *more slowly* in flightless lineages, the only rate difference that survived a simulation null. This suggests stabilising selection or developmental constraint rather than relaxation, although it rests on one dataset. A similar pattern appears in feathers: after flight loss, most feather traits change little, and change is limited and trait-specific [@saitta2025].
+3. **Stabilising selection and developmental constraint.** Polar asymmetry evolved *more slowly* in flightless lineages, the only rate difference that survived a simulation null. This would suggest stabilising selection or developmental constraint rather than relaxation, but it rests on one dataset and on rate models without tip error (see Limitations). A similar pattern appears in feathers: after flight loss, most feather traits change little, and change is limited and trait-specific [@saitta2025].
 
 The HWI association may therefore reflect correlated ecology or body plan rather than selection for flight acting on the egg itself.
 
@@ -236,10 +244,11 @@ The HWI association may therefore reflect correlated ecology or body plan rather
 - **Phylogeny.** The main analyses treat the ratites as a single origin, as on the BirdTree backbone, whereas nuclear and ancient DNA imply several convergent losses [@harshman2008; @mitchell2014]. The three-origin alternative did not change the conclusions, but its unresolved node had to be given an arbitrary (bounded) age.
 - **Divergence times.** These are upper bounds on time since flight loss. For three species placed in BirdTree by taxonomy alone, sister groups and ages are uncertain; two of these pairs therefore rely on literature values.
 - **Classification and metrics.** The kagu's flight ability is debatable. The two datasets measure shape differently and overlap in 16 flightless species, so they are not independent replicates.
-- **Statistical power.** With 12 terrestrial species in 5 origins, the PGLS excludes reversions larger than about `r f2(max(eq_m1$delta_min_sd))` SD but not the `r rng(eq$benchmark_sd)` SD predicted by the HWI benchmark. A simulation on the MCC tree put the power of the present design to detect a benchmark-sized reversion at only `r pct(min(pw_now$power))`–`r pct(max(pw_now$power))`. Reaching 80% power would need about `r k80("pointedness")` terrestrial origins (5 observed plus randomly chosen single-species losses) for pointedness and polar asymmetry, and `r k80_el` for elongation. Extant birds offer `r k_sure`–`r k_max` such origins, so new egg data could make asymmetry testable, but elongation would remain out of reach without extinct taxa.
+- **Statistical power.** With 12 terrestrial species in 5 origins, the PGLS excludes reversions larger than about `r f2(max(eq_m1$delta_min_sd))` SD but not the `r rng(eq$benchmark_sd)` SD predicted by the HWI benchmark. A simulation on the MCC tree put the power of the present design to detect a benchmark-sized reversion at only `r pct(min(pw_now$power))`–`r pct(max(pw_now$power))`. Reaching 80% power would need about `r k80("pointedness")` terrestrial origins (5 observed plus single-species losses placed at random volant tips; a nominal count, because these tips are not checked for independence) for pointedness and polar asymmetry, and `r k80_el` for elongation. Extant birds offer `r k_sure`–`r k_max` such origins, so new egg data could make asymmetry testable, but elongation would remain out of reach without extinct taxa.
+- **Rate models.** The multi-rate Brownian-motion fits include no tip error. The λ null shows that a tip variance shared by all species does not by itself produce the low polar-asymmetry ratio, but a model in which that variance differs between flightless and volant species was not fitted. A lower rate therefore cannot be separated from flightless species simply deviating less from their phylogenetic expectation.
 - **Multiple models.** Flight status was tested in 2 datasets, 5 traits and up to 6 covariate sets without correction for multiple testing; the few significant terms depend on the covariate set or tree.
 
 # Data and code availability {.unnumbered}
 
-All data are public. Most numbers in this report are read directly from the pipeline's output tables.
+All data are public; sources and checksums are listed in `R/01_download.R`. Code and output tables: <https://github.com/czhao4633/birdegg>. Most numbers in this report are read directly from the pipeline's output tables.
 

@@ -9,7 +9,8 @@
 # Two null generators:
 #   BM     : single-rate Brownian motion with the fitted single-rate sigma2
 #   lambda : Pagel's-lambda model fitted to the trait (intercept only), i.e.
-#            BM plus extra tip variance, which brownie.lite does not model;
+#            BM plus extra tip variance, which the brownie.lite fits do not
+#            include;
 #            checks whether that misspecification alone produces low ratios.
 # Reported per trait: where the observed MCC ratio falls in the null
 # distribution (one-sided p = share of null ratios <= observed), the null

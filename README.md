@@ -32,8 +32,18 @@ The write-up is in [`report/report.pdf`](report/report.pdf).
 
 ## Running it
 
-`Rscript run_all.R` runs the whole pipeline in `R/` and renders the report.
-Three data files have to be downloaded by hand first; `R/01_download.R`
-says which ones and where to put them.
+`Rscript run_all.R` runs the whole pipeline in `R/` and renders the report
+(R package versions are pinned in `renv.lock`). Three files cannot be
+downloaded by script and have to be placed in `data/raw/` first:
+
+- Stoddard et al. (2017) Data S1 v2, `stoddard2017/aaj1945_datas1_egg_shape_by_species_v2.xlsx`
+  (Supplementary Materials of doi:10.1126/science.aaj1945);
+- Sayol et al. (2020) Data file S2, `sayol2020/abb6095_data_file_s2.xlsx`
+  (doi:10.1126/sciadv.abb6095);
+- Saitta et al. (2025) Dryad archive, `saitta2025/Supplementary_Data_S1-S5.zip`
+  (doi:10.5061/dryad.qrfj6q5s7).
+
+`R/01_download.R` fetches everything else and checks it against the
+published checksums.
 
 Code: MIT (`LICENSE`). Text and figures: CC BY 4.0.

@@ -197,7 +197,7 @@ for (k in seq_len(nrow(ov))) {
 }
 
 # Divergence time used for H4: posterior median for BirdTree pairs (the MCC
-# tree is a single sample, e.g. ratites 65.9 Myr vs median 80.7 Myr), the
+# tree is a single sample, e.g. ratites 65.9 Myr vs median 78.1 Myr), the
 # literature value for overridden pairs.
 pairs <- pairs |>
   mutate(divergence_myr = if_else(pair_basis == "BirdTree MCC",

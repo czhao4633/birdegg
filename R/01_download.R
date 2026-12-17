@@ -11,7 +11,7 @@
 #   Egg shape (Stoddard et al. 2017, Science 356:1249-1254,
 #     doi:10.1126/science.aaj1945), Data S1 v2.
 #     science.org refuses scripted downloads, so this file must be placed in
-#     data/raw/stoddard2017/ by hand (see README). This script only checks it.
+#     data/raw/stoddard2017/ by hand. This script only checks it.
 
 source(here::here("R", "00_setup.R"))
 
@@ -87,7 +87,7 @@ for (z in grep("\\.zip$", files$dest, value = TRUE)) {
   if (!dir.exists(exdir)) utils::unzip(zp, exdir = exdir, junkpaths = TRUE)
 }
 
-# ---- Manually supplied file -------------------------------------------------
+# ---- Manually supplied files ------------------------------------------------
 stoddard_dir <- file.path(PATHS$raw, "stoddard2017")
 # Create every manual-download folder so users know where files go
 for (d in c("stoddard2017", "sayol2020", "saitta2025")) {

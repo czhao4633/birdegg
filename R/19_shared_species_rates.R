@@ -17,8 +17,10 @@
 #   B. leave one flightless origin out at a time (shared species, R2);
 #   C. lambda null (as in R/15) on the shared species, to see whether the
 #      shared-species ratios are distinguishable from a single rate.
+# Also reported (report, Methods): how well a linear calibration converts
+# one dataset's metric into the other's on the shared species.
 # Outputs: output/tables/shared_rates.csv, shared_rates_loo.csv,
-#          shared_rates_null.csv, shared_traits_cor.csv;
+#          shared_rates_null.csv, shared_traits_cor.csv, shared_calibration.csv;
 #          data/processed/shared_rates_null_cache/*.rds
 
 # Single-threaded BLAS in parallel workers (same reason as in R/09).
@@ -118,6 +120,19 @@ cor_tbl <- bind_rows(
 ) |> mutate(across(where(is.double), ~ signif(.x, 3)))
 write_table(cor_tbl, "shared_traits_cor")
 print(cor_tbl)
+
+# Linear calibration (OLS) of each Montgomerie metric on its Stoddard
+# counterpart. Residuals of the flightless species show whether a converted
+# metric would be biased for exactly the group being compared.
+calib <- bind_rows(lapply(list(c("elongation", "ellipticity"), c("pointedness", "asymmetry")), function(v) {
+  f <- lm(reformulate(v[2], v[1]), data = shared)
+  res_fl <- resid(f)[shared$flightless]
+  tibble(montgomerie_metric = v[1], stoddard_metric = v[2], n = nobs(f),
+         r_squared = signif(summary(f)$r.squared, 3),
+         n_flightless = length(res_fl), n_flightless_resid_negative = sum(res_fl < 0))
+}))
+write_table(calib, "shared_calibration")
+print(calib)
 
 # ---- B. Leave one flightless origin out (shared species, R2) ---------------------
 tree_sh <- keep.tip(mcc, shared$birdtree_name)
